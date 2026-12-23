@@ -1,0 +1,22 @@
+CORRIGÉ DES PHOTOS DE DÉMONSTRATION  (seuil officiel = 5.9)
+=====================================================================
+Ces photos viennent des splits « valid » / « test » de LEAN TRONIC : le modèle ne les a JAMAIS vues
+à l'entraînement. Ce corrigé a été obtenu en important chaque fichier exactement comme dans l'app.
+Ne pas montrer ce fichier au jury.
+
+Photos pour la démo (le modèle a raison, et pour les défauts la zone n°1 tombe sur la pièce manquante) :
+  photo_01.jpg     vérité : Pare-brise manquant          → l'app : ALERTE (anomalie)    score   509.5  ✓ juste  · zone n°1 sur le défaut : oui
+  photo_02.jpg     vérité : Sain                         → l'app : pas d'alerte (sain)  score    -2.4  ✓ juste
+  photo_03.jpg     vérité : Sain                         → l'app : pas d'alerte (sain)  score    -3.2  ✓ juste
+  photo_04.jpg     vérité : Roue manquante               → l'app : ALERTE (anomalie)    score   120.9  ✓ juste  · zone n°1 sur le défaut : oui
+  photo_05.jpg     vérité : Sain                         → l'app : pas d'alerte (sain)  score    -2.0  ✓ juste
+  photo_06.jpg     vérité : Pare-chocs arrière manquant  → l'app : ALERTE (anomalie)    score    15.2  ✓ juste  · zone n°1 sur le défaut : oui
+  photo_07.jpg     vérité : Roue manquante               → l'app : ALERTE (anomalie)    score   121.9  ✓ juste  · zone n°1 sur le défaut : oui
+  photo_08.jpg     vérité : Pare-chocs avant manquant    → l'app : ALERTE (anomalie)    score   600.6  ✓ juste  · zone n°1 sur le défaut : oui
+
+Dossier pieges_limites (à n'utiliser que pour illustrer les limites, si le jury le demande) :
+  piege_A.jpg      vérité : Sain                         → l'app : ALERTE (anomalie)    score   216.8  ✗ faux
+  piege_B.jpg      vérité : Roue manquante               → l'app : pas d'alerte (sain)  score    -2.3  ✗ faux  · zone n°1 sur le défaut : non
+
+Comment s'en servir : app Streamlit → « Sujet 16 · Pipeline » ou « Toy Doctor » → « Importer une photo »
+→ glisser le fichier depuis ce dossier.

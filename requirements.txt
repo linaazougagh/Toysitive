@@ -1,0 +1,10 @@
+# TOYSITIVE — dépendances (versions testées, Python 3.13)
+numpy==2.5.5
+opencv-python==5.1.0.95
+scikit-learn==1.10.0
+scipy==1.18.1
+pandas==3.1.2
+pillow==13.0.0
+matplotlib==3.11.2
+joblib==1.6.0
+streamlit==1.69.0

@@ -1,0 +1,51 @@
+split,label,defect,path,origin,algorithm,score,threshold,prediction
+test,1,falta rueda,test/foto_33_png.rf.9636f15c6623ef4d55cdf70102c731b7.jpg,foto_33.png,OneClassSVM,-0.7284774068643546,-0.7703844039587788,1
+test,0,correcto,test/foto_57_png.rf.dac7c0ce0d2314d6f292353d67d3b9ec.jpg,foto_57.png,OneClassSVM,-0.7132517098687023,-0.7703844039587788,1
+test,1,falta paragolpes delantero,test/foto_54_png.rf.76a5fc39d48c88efc9158b61e89921d3.jpg,foto_54.png,OneClassSVM,-0.6879022218796429,-0.7703844039587788,1
+test,1,falta paragolpes delantero,test/foto_1_png.rf.828b79c4cacca435a52b95d7bbe6b54d.jpg,foto_1.png,OneClassSVM,-0.6485604541039081,-0.7703844039587788,1
+test,1,falta paragolpes delantero,test/foto_24_png.rf.44d76f3112b3576a57161a668ff53622.jpg,foto_24.png,OneClassSVM,-0.0008831190498590491,-0.7703844039587788,1
+test,1,falta paragolpes delantero,test/foto_14_png.rf.e768e1125cd4c1ca0b207303003d4c3f.jpg,foto_14.png,OneClassSVM,-0.6527478558797574,-0.7703844039587788,1
+test,1,falta parabrisas,test/foto_10_png.rf.a13f386b7a1f997830df0b523877bf39.jpg,foto_10.png,OneClassSVM,-0.6925991424745295,-0.7703844039587788,1
+test,1,falta paragolpes delantero,test/foto_69_png.rf.421eae1e8738a8c406e9e34a9e8eaa03.jpg,foto_69.png,OneClassSVM,-0.6169019094245461,-0.7703844039587788,1
+test,1,falta paragolpes trasero,test/foto_82_png.rf.cefc20e2a05c95626de5a1ac2300295f.jpg,foto_82.png,OneClassSVM,-0.6729107088912147,-0.7703844039587788,1
+test,1,falta paragolpes delantero,test/foto_70_png.rf.786bbce4a147fbadfd350ad5b6152104.jpg,foto_70.png,OneClassSVM,-0.6212643963627151,-0.7703844039587788,1
+test,0,correcto,test/foto_67_png.rf.907a4a705c0460c589978a5a7c4d3210.jpg,foto_67.png,OneClassSVM,-0.6914615183538105,-0.7703844039587788,1
+test,1,falta paragolpes delantero,test/foto_6_png.rf.678c80e1740d12b821c2881b94d9f26a.jpg,foto_6.png,OneClassSVM,-5.710987238671805e-13,-0.7703844039587788,1
+test,1,falta rueda,test/foto_63_png.rf.630fb3349f8ce5d01220bad88e348653.jpg,foto_63.png,OneClassSVM,-0.7595218844536408,-0.7703844039587788,1
+test,1,falta rueda,test/foto_87_png.rf.5f9432ef2cfec72d7007be59d65aff03.jpg,foto_87.png,OneClassSVM,-0.7257091137606756,-0.7703844039587788,1
+test,0,correcto,test/foto_10_png.rf.85f0fe23d1ebe9f79c7ac93113cdca7f.jpg,foto_10.png,OneClassSVM,-0.6087264437190293,-0.7703844039587788,1
+test,0,correcto,test/foto_4_png.rf.5ad0e9cbe112cfe4961275631604d894.jpg,foto_4.png,OneClassSVM,-0.717799647374454,-0.7703844039587788,1
+test,1,falta parabrisas,test/foto_36_png.rf.1c08325b3acc30df1f4b215d3cd37059.jpg,foto_36.png,OneClassSVM,-0.714873157007049,-0.7703844039587788,1
+test,1,falta parabrisas,test/foto_41_png.rf.9b03027019503f63496e9f7c756b9975.jpg,foto_41.png,OneClassSVM,-0.30728259888878456,-0.7703844039587788,1
+test,1,falta paragolpes trasero,test/foto_19_png.rf.888df489b0f032899314f6f1a085b01d.jpg,foto_19.png,OneClassSVM,-0.8257292633624771,-0.7703844039587788,0
+test,1,falta paragolpes trasero,test/foto_30_png.rf.3f16c359b3ff707d0ed018edbd600633.jpg,foto_30.png,OneClassSVM,-0.7794286221022428,-0.7703844039587788,0
+test,1,falta rueda,test/foto_9_png.rf.7d49ad39bb338103a14b983ea5cf4ee4.jpg,foto_9.png,OneClassSVM,-0.20838972884181672,-0.7703844039587788,1
+test,1,falta parabrisas,test/foto_52_png.rf.b3465bc1e05b6e09eafee5e7335a84e2.jpg,foto_52.png,OneClassSVM,-0.6740831469864691,-0.7703844039587788,1
+test,1,falta parabrisas,test/foto_16_png.rf.ba60ad549edc523c95f7df986694f54d.jpg,foto_16.png,OneClassSVM,-0.2272675649922321,-0.7703844039587788,1
+test,1,falta rueda,test/foto_47_png.rf.994afa8291949e6724565be1fa0af745.jpg,foto_47.png,OneClassSVM,-0.6239370922520983,-0.7703844039587788,1
+test,1,falta paragolpes trasero,test/foto_100_png.rf.25c5b3bae59f3161614cd67612768e22.jpg,foto_100.png,OneClassSVM,-0.8254564627544158,-0.7703844039587788,0
+test,1,falta rueda,test/foto_33_png.rf.9636f15c6623ef4d55cdf70102c731b7.jpg,foto_33.png,IsolationForest,0.39116985289038575,0.4203877147532429,0
+test,0,correcto,test/foto_57_png.rf.dac7c0ce0d2314d6f292353d67d3b9ec.jpg,foto_57.png,IsolationForest,0.4058231602872515,0.4203877147532429,0
+test,1,falta paragolpes delantero,test/foto_54_png.rf.76a5fc39d48c88efc9158b61e89921d3.jpg,foto_54.png,IsolationForest,0.40155110403818617,0.4203877147532429,0
+test,1,falta paragolpes delantero,test/foto_1_png.rf.828b79c4cacca435a52b95d7bbe6b54d.jpg,foto_1.png,IsolationForest,0.40810192346328333,0.4203877147532429,0
+test,1,falta paragolpes delantero,test/foto_24_png.rf.44d76f3112b3576a57161a668ff53622.jpg,foto_24.png,IsolationForest,0.5681399163980513,0.4203877147532429,1
+test,1,falta paragolpes delantero,test/foto_14_png.rf.e768e1125cd4c1ca0b207303003d4c3f.jpg,foto_14.png,IsolationForest,0.41426735191764197,0.4203877147532429,0
+test,1,falta parabrisas,test/foto_10_png.rf.a13f386b7a1f997830df0b523877bf39.jpg,foto_10.png,IsolationForest,0.3943845913335125,0.4203877147532429,0
+test,1,falta paragolpes delantero,test/foto_69_png.rf.421eae1e8738a8c406e9e34a9e8eaa03.jpg,foto_69.png,IsolationForest,0.42721562097249616,0.4203877147532429,1
+test,1,falta paragolpes trasero,test/foto_82_png.rf.cefc20e2a05c95626de5a1ac2300295f.jpg,foto_82.png,IsolationForest,0.3897389518896175,0.4203877147532429,0
+test,1,falta paragolpes delantero,test/foto_70_png.rf.786bbce4a147fbadfd350ad5b6152104.jpg,foto_70.png,IsolationForest,0.4207497658090773,0.4203877147532429,1
+test,0,correcto,test/foto_67_png.rf.907a4a705c0460c589978a5a7c4d3210.jpg,foto_67.png,IsolationForest,0.4021936762309307,0.4203877147532429,0
+test,1,falta paragolpes delantero,test/foto_6_png.rf.678c80e1740d12b821c2881b94d9f26a.jpg,foto_6.png,IsolationForest,0.6037983906277419,0.4203877147532429,1
+test,1,falta rueda,test/foto_63_png.rf.630fb3349f8ce5d01220bad88e348653.jpg,foto_63.png,IsolationForest,0.38158194230997944,0.4203877147532429,0
+test,1,falta rueda,test/foto_87_png.rf.5f9432ef2cfec72d7007be59d65aff03.jpg,foto_87.png,IsolationForest,0.39101944918036474,0.4203877147532429,0
+test,0,correcto,test/foto_10_png.rf.85f0fe23d1ebe9f79c7ac93113cdca7f.jpg,foto_10.png,IsolationForest,0.4013959082168654,0.4203877147532429,0
+test,0,correcto,test/foto_4_png.rf.5ad0e9cbe112cfe4961275631604d894.jpg,foto_4.png,IsolationForest,0.4060747239415782,0.4203877147532429,0
+test,1,falta parabrisas,test/foto_36_png.rf.1c08325b3acc30df1f4b215d3cd37059.jpg,foto_36.png,IsolationForest,0.3942596832717501,0.4203877147532429,0
+test,1,falta parabrisas,test/foto_41_png.rf.9b03027019503f63496e9f7c756b9975.jpg,foto_41.png,IsolationForest,0.473375898638415,0.4203877147532429,1
+test,1,falta paragolpes trasero,test/foto_19_png.rf.888df489b0f032899314f6f1a085b01d.jpg,foto_19.png,IsolationForest,0.3710581507729475,0.4203877147532429,0
+test,1,falta paragolpes trasero,test/foto_30_png.rf.3f16c359b3ff707d0ed018edbd600633.jpg,foto_30.png,IsolationForest,0.38744864962825354,0.4203877147532429,0
+test,1,falta rueda,test/foto_9_png.rf.7d49ad39bb338103a14b983ea5cf4ee4.jpg,foto_9.png,IsolationForest,0.5005233652590768,0.4203877147532429,1
+test,1,falta parabrisas,test/foto_52_png.rf.b3465bc1e05b6e09eafee5e7335a84e2.jpg,foto_52.png,IsolationForest,0.4052197769893196,0.4203877147532429,0
+test,1,falta parabrisas,test/foto_16_png.rf.ba60ad549edc523c95f7df986694f54d.jpg,foto_16.png,IsolationForest,0.48971362700965476,0.4203877147532429,1
+test,1,falta rueda,test/foto_47_png.rf.994afa8291949e6724565be1fa0af745.jpg,foto_47.png,IsolationForest,0.3908838605827544,0.4203877147532429,0
+test,1,falta paragolpes trasero,test/foto_100_png.rf.25c5b3bae59f3161614cd67612768e22.jpg,foto_100.png,IsolationForest,0.3930564615040172,0.4203877147532429,0

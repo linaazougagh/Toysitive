@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.qodo/
+.streamlit/secrets.toml
+# Jeux Real-IAD (versions 1-2), trop volumineux pour GitHub
+data/raw/*
+!data/raw/LEAN TRONIC QUALITY CONTROL.v1i.coco.zip
+data/processed/

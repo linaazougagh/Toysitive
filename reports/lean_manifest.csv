@@ -1,0 +1,334 @@
+split,label,defect,path,origin
+train,0,correcto,train/foto_94_png.rf.0297bdbccd6f5ebfa19809fbcc20d4aa.jpg,foto_94.png
+train,0,correcto,train/foto_84_png.rf.332f43d12fa4e79d7a51391261599805.jpg,foto_84.png
+train,0,correcto,train/foto_87_png.rf.09812552a2709c52e6c1a3db36bb63e2.jpg,foto_87.png
+train,0,correcto,train/foto_96_png.rf.5547b09ed086745f442483d15ba59e2d.jpg,foto_96.png
+train,0,correcto,train/foto_93_png.rf.50678e655c426f54b487b009ba13b7bd.jpg,foto_93.png
+train,0,correcto,train/foto_90_png.rf.64170e4f9a1ce40be6399521f8653911.jpg,foto_90.png
+train,0,correcto,train/foto_81_png.rf.5ff1e24a5c231d413116800a0a1c2e3c.jpg,foto_81.png
+train,0,correcto,train/foto_92_png.rf.6c5a672a9a38e5caef7b0e4411e993be.jpg,foto_92.png
+train,0,correcto,train/foto_89_png.rf.75791908bdc8054246e3fc8a2dc40681.jpg,foto_89.png
+train,0,correcto,train/foto_85_png.rf.94cbfc5960c65221529742414b3a42b7.jpg,foto_85.png
+train,0,correcto,train/foto_97_png.rf.90e94d34876328773df76675a97bab8e.jpg,foto_97.png
+train,0,correcto,train/foto_88_png.rf.9573e21de9f43643286c7615dd88916c.jpg,foto_88.png
+train,0,correcto,train/foto_9_png.rf.e00ccded40d61e0d73f0a7ee77ffdae7.jpg,foto_9.png
+train,0,correcto,train/foto_98_png.rf.eca96d3b2edaddc2dfa1146e79bfda9e.jpg,foto_98.png
+train,0,correcto,train/foto_56_png.rf.f198538db4eb2e8197dd461299bdef5d.jpg,foto_56.png
+train,0,correcto,train/foto_71_png.rf.060c4ba9e659d1ab5e92fad8e1fb2ab6.jpg,foto_71.png
+train,0,correcto,train/foto_72_png.rf.27ac2fff26730ab7ffb249935527309e.jpg,foto_72.png
+train,0,correcto,train/foto_98_png.rf.6162a2c6995e742dd554a06d8c03d8c3.jpg,foto_98.png
+train,0,correcto,train/foto_77_png.rf.65b8fda669b0b5c1a81e50eea31b1643.jpg,foto_77.png
+train,0,correcto,train/foto_39_png.rf.709265594e91b46def1c86976633d216.jpg,foto_39.png
+train,0,correcto,train/foto_43_png.rf.84f66b50003f27e98faa309cba157d00.jpg,foto_43.png
+train,0,correcto,train/foto_79_png.rf.865319a037d9a8d3daf7111cf78ed633.jpg,foto_79.png
+train,0,correcto,train/foto_76_png.rf.92aa87794a35f6303e34b6d08a532b5e.jpg,foto_76.png
+train,0,correcto,train/foto_73_png.rf.8b9e127edd40b5e584b8a7b4b2d53f5d.jpg,foto_73.png
+train,0,correcto,train/foto_74_png.rf.95840860b560d02b1d3d62bb00a50685.jpg,foto_74.png
+train,0,correcto,train/foto_97_png.rf.bc607b220f2557e2890c601eeac5b9e8.jpg,foto_97.png
+train,0,correcto,train/foto_96_png.rf.a49d0fb38e319d03683a1fc7286eae4c.jpg,foto_96.png
+train,0,correcto,train/foto_37_png.rf.df26497421f2ea50b3c8ceebd4b4ebe2.jpg,foto_37.png
+train,0,correcto,train/foto_42_png.rf.bd23069c8842658ff727462b53ac6433.jpg,foto_42.png
+train,0,correcto,train/foto_75_png.rf.f6455f3f6622e987bd8980b0c2a64699.jpg,foto_75.png
+train,0,correcto,train/foto_78_png.rf.fa3723c5c00351101010c247f4c16cfa.jpg,foto_78.png
+train,0,correcto,train/foto_12_png.rf.65dfc943a5781841591553364d2c1ec8.jpg,foto_12.png
+train,0,correcto,train/foto_11_png.rf.86f91c34d05ee3aa17ccbc115b4d05d9.jpg,foto_11.png
+train,0,correcto,train/foto_0_png.rf.813e64ed939491feebd2b5778940ec2f.jpg,foto_0.png
+train,0,correcto,train/foto_13_png.rf.9bd1738b1014c27e75e7a4c6df69b582.jpg,foto_13.png
+train,0,correcto,train/foto_17_png.rf.ef0f6006717f959f3f8e1029572a798a.jpg,foto_17.png
+train,0,correcto,train/foto_69_png.rf.01318afd4107a63e405d53f4918c4e38.jpg,foto_69.png
+train,0,correcto,train/foto_73_png.rf.11e973918f09cf3037c284bf7d2db0da.jpg,foto_73.png
+train,0,correcto,train/foto_64_png.rf.6ea11eb0328b3129088b923d10d9012c.jpg,foto_64.png
+train,0,correcto,train/foto_79_png.rf.21f8a23612a8e626bfb37e83b1f3bb9c.jpg,foto_79.png
+train,0,correcto,train/foto_71_png.rf.5af4a37841acec6782a6901d223a8b80.jpg,foto_71.png
+train,0,correcto,train/foto_75_png.rf.6988d08df44b5c2e1d7cd9267dff9f10.jpg,foto_75.png
+train,0,correcto,train/foto_78_png.rf.8db686f83980de395c67647f2a9d2a63.jpg,foto_78.png
+train,0,correcto,train/foto_76_png.rf.8d34c40a634a641033b1ecee99ef06e0.jpg,foto_76.png
+train,0,correcto,train/foto_65_png.rf.7eba72f0090415567267139500f41534.jpg,foto_65.png
+train,0,correcto,train/foto_99_png.rf.3765a181c729c60c8707f3f61c3db6d0.jpg,foto_99.png
+train,0,correcto,train/foto_99_png.rf.6aca007624a62c781444faf86ce56f5a.jpg,foto_99.png
+train,0,correcto,train/foto_43_png.rf.017cdac3895c2eb8100a8b55fae01fd8.jpg,foto_43.png
+train,0,correcto,train/foto_56_png.rf.018cba4edff2bf410f2bd5c7827e4d70.jpg,foto_56.png
+train,0,correcto,train/foto_29_png.rf.18745ee332160dfea4ffd72f95c45b9e.jpg,foto_29.png
+train,0,correcto,train/foto_39_png.rf.17c600da43d227d449752166f6233e41.jpg,foto_39.png
+train,0,correcto,train/foto_35_png.rf.2a03bf4a06251ee41c9f51a93dc3924e.jpg,foto_35.png
+train,0,correcto,train/foto_32_png.rf.2565babade539ec770bf313faef5fd81.jpg,foto_32.png
+train,0,correcto,train/foto_55_png.rf.3eb0de4a474a57899f83833fd6a32c4e.jpg,foto_55.png
+train,0,correcto,train/foto_3_png.rf.4c008207104cdce32a9b36e44f43c48b.jpg,foto_3.png
+train,0,correcto,train/foto_59_png.rf.5e179818a808c7a071ac3a9236cfca85.jpg,foto_59.png
+train,0,correcto,train/foto_58_png.rf.4a3448bfdd00a1365faedba32c23cce7.jpg,foto_58.png
+train,0,correcto,train/foto_34_png.rf.79c5ae20d31235f089adf1700b3ae85d.jpg,foto_34.png
+train,0,correcto,train/foto_61_png.rf.8badee01dd2c843ccd818c41702a2c7e.jpg,foto_61.png
+train,0,correcto,train/foto_37_png.rf.a5795be810f65128652235a81fd7a827.jpg,foto_37.png
+train,0,correcto,train/foto_31_png.rf.aa509c3e6decbeba789962dc368c6250.jpg,foto_31.png
+train,0,correcto,train/foto_30_png.rf.aad90e2478b3db18825eb05e07569f52.jpg,foto_30.png
+train,0,correcto,train/foto_41_png.rf.c281a40a6c47473b9c36a1f089b58cbf.jpg,foto_41.png
+train,0,correcto,train/foto_38_png.rf.c6d38300fab2778d133ec1e5caacd78a.jpg,foto_38.png
+train,0,correcto,train/foto_60_png.rf.eac3bdd912cde17845b220aeabdb5f4e.jpg,foto_60.png
+train,0,correcto,train/foto_33_png.rf.e456179856639f70f74c2754e8df7856.jpg,foto_33.png
+train,0,correcto,train/foto_42_png.rf.f5019c26e21767f7a9a7aa789f9b0261.jpg,foto_42.png
+train,0,correcto,train/foto_1_png.rf.2240693ddc20283d97a5e3765d52e6e7.jpg,foto_1.png
+train,0,correcto,train/foto_0_png.rf.142907901dd36499365c570156fa04f8.jpg,foto_0.png
+train,0,correcto,train/foto_100_png.rf.2ed2a74f146f7c94e12309f6a5550b69.jpg,foto_100.png
+train,0,correcto,train/foto_17_png.rf.89af4ed5ce2dcd70fbaf0fbfe2f73448.jpg,foto_17.png
+train,0,correcto,train/foto_61_png.rf.1eceb19e8e04e65be2cf157fa6bce2e4.jpg,foto_61.png
+train,0,correcto,train/foto_11_png.rf.fbc696c356cd8fb2d2ecbcbf015fa2b8.jpg,foto_11.png
+train,0,correcto,train/foto_98_png.rf.591c68451df066e48ce2de0b1971d604.jpg,foto_98.png
+train,0,correcto,train/foto_60_png.rf.66e231da808ee92f22b21622b252d963.jpg,foto_60.png
+train,0,correcto,train/foto_49_png.rf.4f68f731a601c629cdc1738ccfdb6f3a.jpg,foto_49.png
+train,0,correcto,train/foto_55_png.rf.6dd0614a7143d16f257306179395ddf3.jpg,foto_55.png
+train,0,correcto,train/foto_58_png.rf.6a26458504e2d097bfc75af34e0ac4b5.jpg,foto_58.png
+train,0,correcto,train/foto_99_png.rf.9ae328e43b068e7178588f75920dc5da.jpg,foto_99.png
+train,0,correcto,train/foto_64_png.rf.ccaabaa8951681b4955c9e0dafb909a8.jpg,foto_64.png
+train,0,correcto,train/foto_63_png.rf.e80ee15c3fb54ae68c5e4f3a6fd02931.jpg,foto_63.png
+train,0,correcto,train/foto_59_png.rf.e936cf5454882b763a841eddfc864793.jpg,foto_59.png
+train,0,correcto,train/foto_80_png.rf.9f451c2fec619df6278b25550c2b024b.jpg,foto_80.png
+train,0,correcto,train/foto_74_png.rf.9a5152f58da318191b466e2c6b920add.jpg,foto_74.png
+train,0,correcto,train/foto_70_png.rf.a8e2720c9a6439cb62c01487a2dbb4b6.jpg,foto_70.png
+train,0,correcto,train/foto_7_png.rf.ae1b4edd3a9283c0764522b932744e3a.jpg,foto_7.png
+train,0,correcto,train/foto_72_png.rf.b0bd76f58317a4e4405817d14bd1f0de.jpg,foto_72.png
+train,0,correcto,train/foto_77_png.rf.c8596ffdd8718ef57cb24971b15f8f89.jpg,foto_77.png
+train,0,correcto,train/foto_40_png.rf.af65cf0ed8b18a465533bffa653d4d5a.jpg,foto_40.png
+train,0,correcto,train/foto_83_png.rf.fbcb10927158f0976212e29b05a72ad0.jpg,foto_83.png
+train,0,correcto,train/foto_63_png.rf.dc0419072cdce7b024f3144c511488b8.jpg,foto_63.png
+train,0,correcto,train/foto_36_png.rf.cff5e80fb82f25e2fbd221a4ba233473.jpg,foto_36.png
+train,0,correcto,train/foto_86_png.rf.fcc35aaa6579bf5489a68002fe17f76e.jpg,foto_86.png
+train,0,correcto,train/foto_86_png.rf.00c93914ab6e76592f22994ad4779cee.jpg,foto_86.png
+train,0,correcto,train/foto_28_png.rf.36f0c376727bf2cae5ea46c4c7d09055.jpg,foto_28.png
+train,0,correcto,train/foto_21_png.rf.0954838eb1fcc2c77a123550b539a26c.jpg,foto_21.png
+train,0,correcto,train/foto_20_png.rf.463e0ddefe09977eda9cccb19cdf15c2.jpg,foto_20.png
+train,0,correcto,train/foto_27_png.rf.4b2854cac866dd6b9cb3c6de795d72c6.jpg,foto_27.png
+train,0,correcto,train/foto_5_png.rf.54866cc2925a1331c6794875990ab8b2.jpg,foto_5.png
+train,0,correcto,train/foto_47_png.rf.4df0a9c191feab9a9ea226cb608194ac.jpg,foto_47.png
+train,0,correcto,train/foto_16_png.rf.5feb4564a99e17f7f416348f1282d31e.jpg,foto_16.png
+train,0,correcto,train/foto_38_png.rf.678073c628e809daf9d0eb8071a60a4b.jpg,foto_38.png
+train,0,correcto,train/foto_18_png.rf.643a2ea515549df557e5121500f29352.jpg,foto_18.png
+train,0,correcto,train/foto_41_png.rf.801142b75040df1bb9bb3c606808681a.jpg,foto_41.png
+train,0,correcto,train/foto_30_png.rf.68cbae05400d5b5fc4b7900df2e64d95.jpg,foto_30.png
+train,0,correcto,train/foto_29_png.rf.86dc5b9a2405cc8a17f271d5da2f5bdc.jpg,foto_29.png
+train,0,correcto,train/foto_25_png.rf.5b968d2e1f8ba9ef39b08b3c3ccba96d.jpg,foto_25.png
+train,0,correcto,train/foto_22_png.rf.8709a1a620e0d45d188ff8930542b06a.jpg,foto_22.png
+train,0,correcto,train/foto_44_png.rf.89319426d7827a8f2551f89d5e621dd3.jpg,foto_44.png
+train,0,correcto,train/foto_88_png.rf.8bb1636e2e41237db3a07654505cb5e0.jpg,foto_88.png
+train,0,correcto,train/foto_89_png.rf.95f5e904ba554b775a129c0b410af9df.jpg,foto_89.png
+train,0,correcto,train/foto_12_png.rf.8fb25aba6a8bed0f53599a539cb360c5.jpg,foto_12.png
+train,0,correcto,train/foto_2_png.rf.8e151871a4f65738060c7d530b86a206.jpg,foto_2.png
+train,0,correcto,train/foto_15_png.rf.a1e8a085738ceefaf3714983a1011159.jpg,foto_15.png
+train,0,correcto,train/foto_3_png.rf.a4861b467cd8f60c227c62aa6417dec2.jpg,foto_3.png
+train,0,correcto,train/foto_23_png.rf.b450b57ad86073418149a59c010bec82.jpg,foto_23.png
+train,0,correcto,train/foto_83_png.rf.c8a0ee9c206facc7752755bff124b6e9.jpg,foto_83.png
+train,0,correcto,train/foto_80_png.rf.bc37e7bd6c3a2b777f40b91c9b4e8bc2.jpg,foto_80.png
+train,0,correcto,train/foto_49_png.rf.b5e692b7a19752e786e0a57a6ac860f2.jpg,foto_49.png
+train,0,correcto,train/foto_14_png.rf.ac2a93e99ec34aef85ccbd1e20aa8779.jpg,foto_14.png
+train,0,correcto,train/foto_84_png.rf.d42bf22715c52ed0ec0e3119d90dfadb.jpg,foto_84.png
+train,0,correcto,train/foto_46_png.rf.ca601ec77eb4c07f2fa299bc777bff4e.jpg,foto_46.png
+train,0,correcto,train/foto_13_png.rf.cce3eb86bb49bb974066a0b1e61bc216.jpg,foto_13.png
+train,0,correcto,train/foto_40_png.rf.cc399f9f5f20909fe0972b1b816d11b7.jpg,foto_40.png
+train,0,correcto,train/foto_24_png.rf.ecd45aad2895ba6a090d62832f2e6f44.jpg,foto_24.png
+train,0,correcto,train/foto_81_png.rf.f3e63d141183e1317ca92a21b996a9e1.jpg,foto_81.png
+train,0,correcto,train/foto_45_png.rf.edb85907d67a3fb648c25bb4bf4f1133.jpg,foto_45.png
+train,0,correcto,train/foto_80_png.rf.116a1a3d5dab5c854e30a36c165c1de3.jpg,foto_80.png
+train,0,correcto,train/foto_32_png.rf.f656797411054024f4252221845e9498.jpg,foto_32.png
+train,0,correcto,train/foto_79_png.rf.173b3781c6239dfe0793b228ac18ef34.jpg,foto_79.png
+train,0,correcto,train/foto_74_png.rf.2529d0817247ae49b9f06eb36ddd7e5c.jpg,foto_74.png
+train,0,correcto,train/foto_81_png.rf.196721967ef9202ca94983a26dcbe725.jpg,foto_81.png
+train,0,correcto,train/foto_77_png.rf.58f78b29940e710d9ee676ffcd0e6252.jpg,foto_77.png
+train,0,correcto,train/foto_65_png.rf.4fc257c9b036a5f3610dafeac19c0f53.jpg,foto_65.png
+train,0,correcto,train/foto_76_png.rf.5ca885fb2b8592e491f8ae60d83c2414.jpg,foto_76.png
+train,0,correcto,train/foto_71_png.rf.49fbfe01d98655d82ce67c49df5f7a8d.jpg,foto_71.png
+train,0,correcto,train/foto_86_png.rf.74f456796fe898011d83c64f22364ef9.jpg,foto_86.png
+train,0,correcto,train/foto_75_png.rf.62e6e65faa7fa551b74e66aaee100904.jpg,foto_75.png
+train,0,correcto,train/foto_89_png.rf.8501430a3ed8d4247b187bc4c222cdf8.jpg,foto_89.png
+train,0,correcto,train/foto_73_png.rf.90102d449f14f201b694c8fd38a6d9a5.jpg,foto_73.png
+train,0,correcto,train/foto_72_png.rf.a75a2f0febded027adae2c087d6839d3.jpg,foto_72.png
+train,0,correcto,train/foto_78_png.rf.a42417bcee45780edb06ff7076edd897.jpg,foto_78.png
+train,0,correcto,train/foto_7_png.rf.6cce3d7f5998418a85213dc563de67d3.jpg,foto_7.png
+train,0,correcto,train/foto_83_png.rf.d00f59edea6b951fc57d7a0000395fc9.jpg,foto_83.png
+train,0,correcto,train/foto_85_png.rf.e320cf8de4ec5316ba2b4a258d6cf823.jpg,foto_85.png
+train,0,correcto,train/foto_69_png.rf.c53da935e952ec28ba6ce52e8049613f.jpg,foto_69.png
+train,0,correcto,train/foto_70_png.rf.ed48565bb99442ccf1c589151d141b60.jpg,foto_70.png
+train,0,correcto,train/foto_100_png.rf.29ea82b37fd8ac7a31f81785c749766c.jpg,foto_100.png
+train,0,correcto,train/foto_23_png.rf.33d50283fea8988a741ee625b3eb62b7.jpg,foto_23.png
+train,0,correcto,train/foto_16_png.rf.0d9a48f0bdbefb989606e278916d91d6.jpg,foto_16.png
+train,0,correcto,train/foto_20_png.rf.474580f0ef378fbdfdd44984004704c5.jpg,foto_20.png
+train,0,correcto,train/foto_28_png.rf.53b6ed37965fb61ca1a4764a01d1245a.jpg,foto_28.png
+train,0,correcto,train/foto_24_png.rf.5b1963837e8132c637a497a2b89a8bff.jpg,foto_24.png
+train,0,correcto,train/foto_27_png.rf.76f7346afdc6605a10e640e74f1feb33.jpg,foto_27.png
+train,0,correcto,train/foto_22_png.rf.b07209596f662dea73379bc919ce2d9e.jpg,foto_22.png
+train,0,correcto,train/foto_18_png.rf.bae8d1f3065e4549d9e2794b07b68aa8.jpg,foto_18.png
+train,0,correcto,train/foto_2_png.rf.84a00ffa2d273751388d3ab4fa9b7e8a.jpg,foto_2.png
+train,0,correcto,train/foto_26_png.rf.7fb9519e72b6425100a9f121098a3c8d.jpg,foto_26.png
+train,0,correcto,train/foto_32_png.rf.b88f0e9cc8041d160edf5617afb9b07e.jpg,foto_32.png
+train,0,correcto,train/foto_25_png.rf.bf88d286f8441387ab74b3384cfcb252.jpg,foto_25.png
+train,0,correcto,train/foto_14_png.rf.c3b3513cf3906dbe643be9a190157f0c.jpg,foto_14.png
+train,0,correcto,train/foto_1_png.rf.c416981b47071abc2426baa698920911.jpg,foto_1.png
+train,0,correcto,train/foto_15_png.rf.e514f864cefd31fea23dd15d2f476e75.jpg,foto_15.png
+train,0,correcto,train/foto_21_png.rf.d12e16d3a7cde15c4e12d297a4f5bea5.jpg,foto_21.png
+train,0,correcto,train/foto_3_png.rf.fb939cacf6bc525cac5002cba1958287.jpg,foto_3.png
+train,0,correcto,train/foto_100_png.rf.14624cc0a0cf37cb13de03d6157ccad9.jpg,foto_100.png
+train,0,correcto,train/foto_87_png.rf.1e94e804fbd74edbe42dda2481fcda72.jpg,foto_87.png
+train,0,correcto,train/foto_16_png.rf.14f52ffeebdc390401ebd5c1d1d85787.jpg,foto_16.png
+train,0,correcto,train/foto_13_png.rf.307f5bce98558cdc80e1f307e3c76c53.jpg,foto_13.png
+train,0,correcto,train/foto_9_png.rf.3e0d579911f0f74074505c7f9344a48d.jpg,foto_9.png
+train,0,correcto,train/foto_14_png.rf.38117dedf7df545ed1405438e5e55cb8.jpg,foto_14.png
+train,0,correcto,train/foto_12_png.rf.82adc956f500e43a958d17e8c06d7b28.jpg,foto_12.png
+train,0,correcto,train/foto_1_png.rf.9d92eecf08318edb604699ef0568feaa.jpg,foto_1.png
+train,0,correcto,train/foto_17_png.rf.75f599ffb7100f700ffd7302b33a2c65.jpg,foto_17.png
+train,0,correcto,train/foto_88_png.rf.9da04b4e7f3ec707f780e280b07349dc.jpg,foto_88.png
+train,0,correcto,train/foto_0_png.rf.c3d976189da30264aa6e06fa667e82d2.jpg,foto_0.png
+train,0,correcto,train/foto_90_png.rf.c7ed1836b0b92f00bb8ce678951d7e2c.jpg,foto_90.png
+train,0,correcto,train/foto_84_png.rf.59089d187b93f48ada941a1abb2707e4.jpg,foto_84.png
+train,0,correcto,train/foto_18_png.rf.a4017a78587bb1b01850e128f0dd0f2f.jpg,foto_18.png
+train,0,correcto,train/foto_15_png.rf.d9734049067b4c8b658751d714e633b6.jpg,foto_15.png
+train,0,correcto,train/foto_11_png.rf.fb95b3eb82c0dac2038bd83133ef2720.jpg,foto_11.png
+train,0,correcto,train/foto_36_png.rf.05830d1bb8ecdec561a89b54cf675994.jpg,foto_36.png
+train,0,correcto,train/foto_37_png.rf.0044fa53c969a7db825663eb51b8f71b.jpg,foto_37.png
+train,0,correcto,train/foto_26_png.rf.2138063e0765178553a86a381baf3775.jpg,foto_26.png
+train,0,correcto,train/foto_33_png.rf.8b64724f8679bc15adb175c319d25d62.jpg,foto_33.png
+train,0,correcto,train/foto_34_png.rf.64e2d4bbb380707c309706cd89c75da2.jpg,foto_34.png
+train,0,correcto,train/foto_35_png.rf.7a93f8e46bebf14ce562c169057c2f15.jpg,foto_35.png
+train,0,correcto,train/foto_31_png.rf.f60a06c8b7a2d5831639480eed294a15.jpg,foto_31.png
+train,0,correcto,train/foto_92_png.rf.126a6ec0072f1736f571c5584dd6fb5b.jpg,foto_92.png
+train,0,correcto,train/foto_87_png.rf.7c184813e1f8dd2bf703f60819e15735.jpg,foto_87.png
+train,0,correcto,train/foto_94_png.rf.16868c1789e56550f9441fbbe43177f5.jpg,foto_94.png
+train,0,correcto,train/foto_9_png.rf.cb2eeccb1e83af1acfaafbe58d60ebda.jpg,foto_9.png
+train,0,correcto,train/foto_93_png.rf.e02a1995fbb64d46feef598942ddfb17.jpg,foto_93.png
+train,0,correcto,train/foto_90_png.rf.fa08e65d4601c09947ec57279dde62eb.jpg,foto_90.png
+train,0,correcto,train/foto_30_png.rf.0c769f83460d3aefe4b796e62d8ba507.jpg,foto_30.png
+train,0,correcto,train/foto_29_png.rf.38c4895a98f591541b4ee7ca67745ac4.jpg,foto_29.png
+train,0,correcto,train/foto_85_png.rf.fa0b4efe1e178e7467a1697fb6da5e6b.jpg,foto_85.png
+train,0,correcto,train/foto_33_png.rf.be2b89807019383dc590fafd44e951ba.jpg,foto_33.png
+train,0,correcto,train/foto_31_png.rf.553361e7a88a4fc47d3c4cccc41d4d54.jpg,foto_31.png
+train,0,correcto,train/foto_35_png.rf.7f0b9911f5b8583c2b657b17d9adc245.jpg,foto_35.png
+train,0,correcto,train/foto_36_png.rf.ed518e54b57839b2a82ec4c08f6490d2.jpg,foto_36.png
+train,0,correcto,train/foto_34_png.rf.fe1549eb8884ff2a5813db8c3d1e7c6c.jpg,foto_34.png
+train,0,correcto,train/foto_23_png.rf.00c2638a3d4269ea2c5425a318f28065.jpg,foto_23.png
+train,0,correcto,train/foto_25_png.rf.01bece9c031bbc0d856b5c76f423a423.jpg,foto_25.png
+train,0,correcto,train/foto_26_png.rf.19b038ac5749881c45a2ab6ba65b1060.jpg,foto_26.png
+train,0,correcto,train/foto_53_png.rf.0ff025623a0f759672dfa80ef80daea4.jpg,foto_53.png
+train,0,correcto,train/foto_20_png.rf.10007dcf8c9373f4b863a5327cc074f4.jpg,foto_20.png
+train,0,correcto,train/foto_24_png.rf.20404d87ed8819d62b8a68fff0ebe9c7.jpg,foto_24.png
+train,0,correcto,train/foto_5_png.rf.213435e3add2c59e0d873baf544c83dc.jpg,foto_5.png
+train,0,correcto,train/foto_21_png.rf.3d3b6e1087b63132998d371822e555b4.jpg,foto_21.png
+train,0,correcto,train/foto_54_png.rf.3a66093497e31c38e5aac4e34c6dbb3b.jpg,foto_54.png
+train,0,correcto,train/foto_52_png.rf.614daa621fafebebbd84b45f23039ffc.jpg,foto_52.png
+train,0,correcto,train/foto_51_png.rf.4fc6fdbe83a28f7ff861ce38bf35b5e2.jpg,foto_51.png
+train,0,correcto,train/foto_27_png.rf.8dc3c257d72a309d2a850d043a139d2b.jpg,foto_27.png
+train,0,correcto,train/foto_28_png.rf.9eea3eab6d94153302c2d5b90f57bd5a.jpg,foto_28.png
+train,0,correcto,train/foto_2_png.rf.a28030a34782ea6afc272cab4093da50.jpg,foto_2.png
+train,0,correcto,train/foto_46_png.rf.ce51e5624bdb04922365366d71ab49ae.jpg,foto_46.png
+train,0,correcto,train/foto_45_png.rf.b943db70680cacfa0e4da6c3845df6fc.jpg,foto_45.png
+train,0,correcto,train/foto_47_png.rf.bf44c3dca9ecf19b1800488fc423de00.jpg,foto_47.png
+train,0,correcto,train/foto_44_png.rf.e7b8ed2d11b01bb72026243518d8b3e6.jpg,foto_44.png
+train,0,correcto,train/foto_49_png.rf.febffcfa533f48606a7212e0581b104a.jpg,foto_49.png
+train,0,correcto,train/foto_22_png.rf.e688f7b1c6d76146bb48dcf0461b6b82.jpg,foto_22.png
+train,0,correcto,train/foto_92_png.rf.25dd4cfb12b239e99879d20043177977.jpg,foto_92.png
+train,0,correcto,train/foto_45_png.rf.4fcb42771ca1b2ad5637086939723898.jpg,foto_45.png
+train,0,correcto,train/foto_93_png.rf.2e51d31b48eca45cd7a1f6a1f016dbc3.jpg,foto_93.png
+train,0,correcto,train/foto_51_png.rf.60d5673bcee3558366fe0cf0c73d5e48.jpg,foto_51.png
+train,0,correcto,train/foto_39_png.rf.706885729c0205267f2339d8de921e3d.jpg,foto_39.png
+train,0,correcto,train/foto_38_png.rf.67a0e39c9d01d72bf5bf9d5e69234378.jpg,foto_38.png
+train,0,correcto,train/foto_97_png.rf.6f7a050dffefaf578837d1306e7cd7f8.jpg,foto_97.png
+train,0,correcto,train/foto_44_png.rf.6f811905f16270a31e11db7053dccfc0.jpg,foto_44.png
+train,0,correcto,train/foto_41_png.rf.80b63c92a54aa7d00516438d55d21292.jpg,foto_41.png
+train,0,correcto,train/foto_42_png.rf.789f51092a029851c72c4cd707e33d77.jpg,foto_42.png
+train,0,correcto,train/foto_54_png.rf.a1142e18823842600a8f0f6f8e47249a.jpg,foto_54.png
+train,0,correcto,train/foto_96_png.rf.901d3a935cd07aaeb7a517980cd5550f.jpg,foto_96.png
+train,0,correcto,train/foto_40_png.rf.98707c6899629d37c76bb37213fde778.jpg,foto_40.png
+train,0,correcto,train/foto_46_png.rf.a33814429f891b77c1fb59b1dd444ff4.jpg,foto_46.png
+train,0,correcto,train/foto_94_png.rf.d49c29d79a0ce88fda68f9320eb65607.jpg,foto_94.png
+train,0,correcto,train/foto_5_png.rf.b3df4410d911c46f748775a07c56cbb5.jpg,foto_5.png
+train,0,correcto,train/foto_43_png.rf.f763f77dc4d8c082b3811e60f9b663ce.jpg,foto_43.png
+train,0,correcto,train/foto_53_png.rf.ed2d224c5bdb02985001508f384ffb83.jpg,foto_53.png
+train,0,correcto,train/foto_69_png.rf.036c57039411062299fc1c442f49d222.jpg,foto_69.png
+train,0,correcto,train/foto_52_png.rf.f97ca2e63f4dae06b7be005a9f142c43.jpg,foto_52.png
+train,0,correcto,train/foto_47_png.rf.facabfa6d9052f31bc9211d8d75e7d3c.jpg,foto_47.png
+train,0,correcto,train/foto_56_png.rf.391e5178a5531c6a295d6cb569fe3ee7.jpg,foto_56.png
+train,0,correcto,train/foto_53_png.rf.29373b63cd7ec6ceb16d10e7750f0292.jpg,foto_53.png
+train,0,correcto,train/foto_70_png.rf.46951578575a2694292c668009a1a33e.jpg,foto_70.png
+train,0,correcto,train/foto_60_png.rf.496207eb05fa37764b2d4b012dd17fd8.jpg,foto_60.png
+train,0,correcto,train/foto_54_png.rf.3baa3f6d7ee500aed4637d7c6d1c2d54.jpg,foto_54.png
+train,0,correcto,train/foto_59_png.rf.5b15fe829a1e94682aa0434d0946ae36.jpg,foto_59.png
+train,0,correcto,train/foto_58_png.rf.53bdada4ca7716374c80f450e872cda5.jpg,foto_58.png
+train,0,correcto,train/foto_55_png.rf.6bb4b80661d74a94e4d4389aef339906.jpg,foto_55.png
+train,0,correcto,train/foto_65_png.rf.a2aec449c1ea09012f3c8fe68d5aefba.jpg,foto_65.png
+train,0,correcto,train/foto_63_png.rf.ab41e7d47ae18a50731dda17f846d9bf.jpg,foto_63.png
+train,0,correcto,train/foto_7_png.rf.ac8b9356e3131b4f51ae7332d15b63e5.jpg,foto_7.png
+train,0,correcto,train/foto_51_png.rf.ec9786ee748c7f95bfe9d1d64b42c04c.jpg,foto_51.png
+train,0,correcto,train/foto_52_png.rf.f17b6feace2364141cc01d816e9927f6.jpg,foto_52.png
+train,0,correcto,train/foto_61_png.rf.e25651e6e26a51fc010d67836c60149f.jpg,foto_61.png
+train,0,correcto,train/foto_64_png.rf.1999ffb40d70a7549b1a4ea267757fd2.jpg,foto_64.png
+valid,1,falta paragolpes trasero,valid/foto_7_png.rf.490c186b14dc86688f89f90d83d7c4ec.jpg,foto_7.png
+valid,1,falta paragolpes trasero,valid/foto_61_png.rf.a5c8f38eea4b47023fa3f7e4bd0a1741.jpg,foto_61.png
+valid,1,falta rueda,valid/foto_40_png.rf.4336d16325e97c9fdaf466df79b0b128.jpg,foto_40.png
+valid,1,falta rueda,valid/foto_32_png.rf.79984f915eee7e9708f0bbca5468f644.jpg,foto_32.png
+valid,0,correcto,valid/foto_6_png.rf.0bfc676c105bb4464ce92ec534a63e5c.jpg,foto_6.png
+valid,0,correcto,valid/foto_66_png.rf.cb8ad10f2eb5faf5b83d9af77773e454.jpg,foto_66.png
+valid,0,correcto,valid/foto_68_png.rf.9381077a2f184ef418c786d094522e74.jpg,foto_68.png
+valid,1,falta paragolpes delantero,valid/foto_11_png.rf.240ee9d56343d41b5850b2f189e894b1.jpg,foto_11.png
+valid,1,falta parabrisas,valid/foto_76_png.rf.4129dcc76141f6282d346a75f17fece6.jpg,foto_76.png
+valid,1,falta paragolpes delantero,valid/foto_16_png.rf.87fecccc2789a19d1c2df559e3840037.jpg,foto_16.png
+valid,1,falta paragolpes delantero,valid/foto_0_png.rf.7e4365a25a6202c1f4eb862ce2507bf1.jpg,foto_0.png
+valid,1,falta paragolpes delantero,valid/foto_31_png.rf.b24e1c17acceeb32f77caa38179a57a6.jpg,foto_31.png
+valid,1,falta paragolpes delantero,valid/foto_28_png.rf.93f79c5d4a8543e702fb97c2c4e2bf74.jpg,foto_28.png
+valid,1,falta paragolpes trasero,valid/foto_90_png.rf.c33b642c7478a6411896de87e05ce930.jpg,foto_90.png
+valid,1,falta rueda,valid/foto_81_png.rf.f7fc00a451f60d98ec443d3f3faed611.jpg,foto_81.png
+valid,1,falta parabrisas,valid/foto_14_png.rf.bedc43c24df5689d8b515aea57f543a1.jpg,foto_14.png
+valid,1,falta paragolpes delantero,valid/foto_64_png.rf.2e99d7282d87a8da36763a692112ae29.jpg,foto_64.png
+valid,1,falta paragolpes delantero,valid/foto_72_png.rf.9923d5578a8875a978578a690d98d51e.jpg,foto_72.png
+valid,0,correcto,valid/foto_62_png.rf.39fbe6e14ffde7724ec6c4a12779ee28.jpg,foto_62.png
+valid,1,falta paragolpes delantero,valid/foto_63_png.rf.e0b420de8ff1fd6c41d90cdb4d36d44f.jpg,foto_63.png
+valid,0,correcto,valid/foto_8_png.rf.d2bfbbdcac307fc71734b655905bd32a.jpg,foto_8.png
+valid,0,correcto,valid/foto_95_png.rf.a2400973dfdfec3c20f16dc60b7b417e.jpg,foto_95.png
+valid,1,falta parabrisas,valid/foto_96_png.rf.55451092c47ed4bea74cdb5e5c2005e9.jpg,foto_96.png
+valid,1,falta parabrisas,valid/foto_24_png.rf.9f8490441ccd8abc2c7535f82c614486.jpg,foto_24.png
+valid,1,falta rueda,valid/foto_64_png.rf.1b345f3a1f708d2e9188d4ad0db201d4.jpg,foto_64.png
+valid,1,falta parabrisas,valid/foto_88_png.rf.d019deb6df451aff773827b61b5c7935.jpg,foto_88.png
+valid,1,falta rueda,valid/foto_71_png.rf.f1a05a520af6c45b99db3bfc9cc7dc63.jpg,foto_71.png
+valid,1,falta rueda,valid/foto_73_png.rf.55bf44e370ec6ffaaec39b3b7cf59224.jpg,foto_73.png
+valid,1,falta paragolpes delantero,valid/foto_52_png.rf.959a359a641e583a2a292378df14b98f.jpg,foto_52.png
+valid,1,falta rueda,valid/foto_56_png.rf.ec511ab5c7c0c03316a316d692303f26.jpg,foto_56.png
+valid,1,falta rueda,valid/foto_16_png.rf.860cd210b62259ce33e17521b5e01d8f.jpg,foto_16.png
+valid,0,correcto,valid/foto_82_png.rf.35dd1493251dc05146d2bd94e907ced5.jpg,foto_82.png
+valid,0,correcto,valid/foto_48_png.rf.9fd01447621a5225cb35ca7a8f2c5ab7.jpg,foto_48.png
+valid,0,correcto,valid/foto_50_png.rf.41380a1d9bc646967438173899766611.jpg,foto_50.png
+valid,1,falta parabrisas,valid/foto_17_png.rf.984ca3d78892a2f08a183bfd1a3d565c.jpg,foto_17.png
+valid,0,correcto,valid/foto_19_png.rf.6444f156728304f5c65f778fd1552460.jpg,foto_19.png
+valid,1,falta parabrisas,valid/foto_37_png.rf.cc6f3e6990488ebcf69ee23587336395.jpg,foto_37.png
+valid,1,falta paragolpes delantero,valid/foto_94_png.rf.2d5a4ed7046a1da4673884a04f17e6f2.jpg,foto_94.png
+valid,1,falta paragolpes trasero,valid/foto_24_png.rf.574ca5bca8a380ec27228ba2291d859d.jpg,foto_24.png
+valid,1,falta parabrisas,valid/foto_39_png.rf.c3e616e34d739d2565c1b026d5cdf7b2.jpg,foto_39.png
+valid,1,falta paragolpes trasero,valid/foto_23_png.rf.5d7cbdf47689713408b4a167f995ca57.jpg,foto_23.png
+valid,1,falta paragolpes delantero,valid/foto_95_png.rf.4438c1c8f6bb1affd6ca029984d6a969.jpg,foto_95.png
+valid,1,falta paragolpes delantero,valid/foto_88_png.rf.834c9ca3bd0fd7e425f4cebfcf8c7b91.jpg,foto_88.png
+valid,1,falta paragolpes trasero,valid/foto_41_png.rf.8c381804d98119277a8e7f56c311419b.jpg,foto_41.png
+valid,1,falta paragolpes delantero,valid/foto_9_png.rf.d6b410bd47add980cb3113e0d6e7bd22.jpg,foto_9.png
+valid,1,falta paragolpes delantero,valid/foto_91_png.rf.de1a4e37dbbc575ab48005c6b54e7acd.jpg,foto_91.png
+valid,1,falta rueda,valid/foto_75_png.rf.bc2cf0e9e9f0c8fbec15fa6bdf759852.jpg,foto_75.png
+valid,1,falta rueda,valid/foto_45_png.rf.ab0dd2ccdd5f1cabe304e970084a8eef.jpg,foto_45.png
+valid,1,falta rueda,valid/foto_5_png.rf.c10a6ca77332f25376363d9ce2c8a0f0.jpg,foto_5.png
+valid,0,correcto,valid/foto_91_png.rf.712745e07467ebacb330556a6f5f348f.jpg,foto_91.png
+test,1,falta rueda,test/foto_33_png.rf.9636f15c6623ef4d55cdf70102c731b7.jpg,foto_33.png
+test,0,correcto,test/foto_57_png.rf.dac7c0ce0d2314d6f292353d67d3b9ec.jpg,foto_57.png
+test,1,falta paragolpes delantero,test/foto_54_png.rf.76a5fc39d48c88efc9158b61e89921d3.jpg,foto_54.png
+test,1,falta paragolpes delantero,test/foto_1_png.rf.828b79c4cacca435a52b95d7bbe6b54d.jpg,foto_1.png
+test,1,falta paragolpes delantero,test/foto_24_png.rf.44d76f3112b3576a57161a668ff53622.jpg,foto_24.png
+test,1,falta paragolpes delantero,test/foto_14_png.rf.e768e1125cd4c1ca0b207303003d4c3f.jpg,foto_14.png
+test,1,falta parabrisas,test/foto_10_png.rf.a13f386b7a1f997830df0b523877bf39.jpg,foto_10.png
+test,1,falta paragolpes delantero,test/foto_69_png.rf.421eae1e8738a8c406e9e34a9e8eaa03.jpg,foto_69.png
+test,1,falta paragolpes trasero,test/foto_82_png.rf.cefc20e2a05c95626de5a1ac2300295f.jpg,foto_82.png
+test,1,falta paragolpes delantero,test/foto_70_png.rf.786bbce4a147fbadfd350ad5b6152104.jpg,foto_70.png
+test,0,correcto,test/foto_67_png.rf.907a4a705c0460c589978a5a7c4d3210.jpg,foto_67.png
+test,1,falta paragolpes delantero,test/foto_6_png.rf.678c80e1740d12b821c2881b94d9f26a.jpg,foto_6.png
+test,1,falta rueda,test/foto_63_png.rf.630fb3349f8ce5d01220bad88e348653.jpg,foto_63.png
+test,1,falta rueda,test/foto_87_png.rf.5f9432ef2cfec72d7007be59d65aff03.jpg,foto_87.png
+test,0,correcto,test/foto_10_png.rf.85f0fe23d1ebe9f79c7ac93113cdca7f.jpg,foto_10.png
+test,0,correcto,test/foto_4_png.rf.5ad0e9cbe112cfe4961275631604d894.jpg,foto_4.png
+test,1,falta parabrisas,test/foto_36_png.rf.1c08325b3acc30df1f4b215d3cd37059.jpg,foto_36.png
+test,1,falta parabrisas,test/foto_41_png.rf.9b03027019503f63496e9f7c756b9975.jpg,foto_41.png
+test,1,falta paragolpes trasero,test/foto_19_png.rf.888df489b0f032899314f6f1a085b01d.jpg,foto_19.png
+test,1,falta paragolpes trasero,test/foto_30_png.rf.3f16c359b3ff707d0ed018edbd600633.jpg,foto_30.png
+test,1,falta rueda,test/foto_9_png.rf.7d49ad39bb338103a14b983ea5cf4ee4.jpg,foto_9.png
+test,1,falta parabrisas,test/foto_52_png.rf.b3465bc1e05b6e09eafee5e7335a84e2.jpg,foto_52.png
+test,1,falta parabrisas,test/foto_16_png.rf.ba60ad549edc523c95f7df986694f54d.jpg,foto_16.png
+test,1,falta rueda,test/foto_47_png.rf.994afa8291949e6724565be1fa0af745.jpg,foto_47.png
+test,1,falta paragolpes trasero,test/foto_100_png.rf.25c5b3bae59f3161614cd67612768e22.jpg,foto_100.png

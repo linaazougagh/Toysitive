@@ -1,0 +1,19 @@
+configuration,famille,algorithme,mode,k,auroc,ic95_bas,ic95_haut
+"Version 3 du projet (descripteurs train_lean, un seul modèle)",Version 3,One-Class SVM,Un seul modèle,1,0.5744444444444444,0.41333333333333333,0.7300277777777776
+"Version 3 du projet (descripteurs train_lean, un seul modèle)",Version 3,Isolation Forest,Un seul modèle,1,0.5177777777777778,0.36777777777777776,0.6666944444444443
+Histogrammes par zones · Un seul modèle,Histogrammes par zones,One-Class SVM,Un seul modèle,1,0.5655555555555556,0.4010833333333333,0.7166666666666667
+Histogrammes par zones · Experts par point de vue (k=6),Histogrammes par zones,One-Class SVM,Experts par point de vue (k=6),6,0.7244444444444444,0.5755277777777779,0.8577777777777778
+Histogrammes par zones · Un seul modèle,Histogrammes par zones,Isolation Forest,Un seul modèle,1,0.4688888888888889,0.3288888888888889,0.6088888888888888
+Histogrammes par zones · Experts par point de vue (k=6),Histogrammes par zones,Isolation Forest,Experts par point de vue (k=6),6,0.6255555555555556,0.46105555555555555,0.7811111111111111
+SIFT dense (grille 8×8) · Un seul modèle,SIFT dense (grille 8×8),One-Class SVM,Un seul modèle,1,0.6211111111111111,0.47330555555555553,0.7566666666666666
+SIFT dense (grille 8×8) · Experts par point de vue (k=6),SIFT dense (grille 8×8),One-Class SVM,Experts par point de vue (k=6),6,0.741111111111111,0.5777222222222221,0.8811111111111111
+SIFT dense (grille 8×8) · Un seul modèle,SIFT dense (grille 8×8),Isolation Forest,Un seul modèle,1,0.6566666666666666,0.47444444444444445,0.8289166666666666
+SIFT dense (grille 8×8) · Experts par point de vue (k=6),SIFT dense (grille 8×8),Isolation Forest,Experts par point de vue (k=6),6,0.6488888888888888,0.47663888888888883,0.8044444444444444
+ORB · sac de mots visuels · Un seul modèle,ORB · sac de mots visuels,One-Class SVM,Un seul modèle,1,0.6833333333333333,0.5277777777777778,0.8255833333333331
+ORB · sac de mots visuels · Experts par point de vue (k=6),ORB · sac de mots visuels,One-Class SVM,Experts par point de vue (k=6),6,0.7,0.536611111111111,0.8455555555555555
+ORB · sac de mots visuels · Un seul modèle,ORB · sac de mots visuels,Isolation Forest,Un seul modèle,1,0.5966666666666667,0.43330555555555555,0.7478055555555553
+ORB · sac de mots visuels · Experts par point de vue (k=6),ORB · sac de mots visuels,Isolation Forest,Experts par point de vue (k=6),6,0.6022222222222222,0.4255555555555556,0.766722222222222
+SIFT · sac de mots visuels · Un seul modèle,SIFT · sac de mots visuels,One-Class SVM,Un seul modèle,1,0.6,0.4255277777777778,0.7744444444444445
+SIFT · sac de mots visuels · Experts par point de vue (k=6),SIFT · sac de mots visuels,One-Class SVM,Experts par point de vue (k=6),6,0.4855555555555555,0.31997222222222216,0.6566666666666666
+SIFT · sac de mots visuels · Un seul modèle,SIFT · sac de mots visuels,Isolation Forest,Un seul modèle,1,0.5655555555555556,0.3966388888888888,0.7255555555555555
+SIFT · sac de mots visuels · Experts par point de vue (k=6),SIFT · sac de mots visuels,Isolation Forest,Experts par point de vue (k=6),6,0.4966666666666667,0.3055555555555556,0.6855833333333332

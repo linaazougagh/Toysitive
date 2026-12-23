@@ -1,0 +1,38 @@
+TOYSITIVE — Une seconde vie pour chaque jouet
+Sujet 16 : Visual Anomaly Detection (Image)
+Équipe : Lina · Asmae · Adam
+=============================================================
+
+À OUVRIR EN PREMIER
+   1. FICHE_TECHNIQUE_TOYSITIVE.pdf
+      La fiche technique (5 pages) : données, 4 phases, protocole, résultats, justifications, limites.
+   2. soutenance/TOYSITIVE_soutenance.html
+      L'interface interactive de soutenance : double-clic, s'ouvre dans Chrome ou Edge,
+      sans installation ni internet. Touches : 0 accueil · 1–6 onglets · V diagnostic/4 phases · R vérité.
+
+OÙ SONT LES 4 PHASES DU SUJET
+   src/toysitive_vision.py
+      Phase 1 Prétraitement      crop_toy, denoise (filtre médian 3×3), align (ORB + RANSAC, repli ECC)
+      Phase 2 Caractéristiques   zone_features (histogrammes par zones), dense_sift, BagOfVisualWords (ORB / SIFT)
+      Phase 3 Apprentissage      ViewpointExperts : 6 points de vue (KMeans) × One-Class SVM ; Isolation Forest comparé
+      Phase 4 Reconnaissance     AnomalyEngine.inspect : score, seuil, carte des zones suspectes
+
+AUTRES FICHIERS
+   src/train_sujet16.py        entraînement, comparaisons, ablation, figures
+   src/verif_protocole.py      vérifications : séparation des ensembles, choix refaits sur la validation seule
+   src/export_soutenance.py    génère la page de soutenance à partir du modèle entraîné
+   app/toysitive_v4.py         application Streamlit (Pipeline, Toy Doctor, Rescue Journey, Donation Passport, AI Lab)
+   reports/sujet16/            résultats chiffrés (summary.json, verification.json, CSV) et figures
+   soutenance/photos_demo/     8 photos jamais vues à l'entraînement + CORRIGE.txt
+   README_V4.txt               notes détaillées de la version finale
+   Les fichiers des versions précédentes (app/toysitive_v2.py, v3, src/train_lean.py, ...) sont conservés pour l'historique.
+
+RELANCER LE PROJET (optionnel)
+   Le jeu de données et les modèles entraînés sont inclus : l'application se lance directement.
+
+   pip install -r requirements.txt
+   python src/train_sujet16.py        (entraînement + évaluation + figures)
+   python src/verif_protocole.py      (vérifications scientifiques)
+   python -m streamlit run app/toysitive_v4.py
+
+Données : LEAN TRONIC Quality Control (Roboflow Universe, CC BY 4.0). Prototype académique.

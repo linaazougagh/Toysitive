@@ -1,0 +1,201 @@
+{
+  "separation": {
+    "ecart_doublons_reference_mediane": 1.650763888888889,
+    "niveau_doublon": 2.440381944444445,
+    "paires_reference": 86,
+    "eval_vs_train_ecart_min": 3.6338194444444443,
+    "eval_vs_train_ecart_median": 11.499166666666667,
+    "eval_suspects": 0,
+    "test_vs_valid_ecart_min": 6.029444444444445,
+    "test_suspects": 0,
+    "noms_sources_communs_train_eval": 54
+  },
+  "splits": {
+    "valid": 50,
+    "valid_sains": 11,
+    "test": 25,
+    "test_sains": 4
+  },
+  "par_split": {
+    "retenu_k6": {
+      "tout": 0.741111111111111,
+      "valid": 0.717948717948718,
+      "test": 0.8095238095238094,
+      "ic95_valid": [
+        0.5034965034965035,
+        0.9114219114219114
+      ],
+      "ic95_test": [
+        0.5116071428571428,
+        1.0
+      ]
+    },
+    "aligne_k6": {
+      "tout": 0.7677777777777778,
+      "valid": 0.7389277389277389,
+      "test": 0.8095238095238095
+    }
+  },
+  "k_par_split": [
+    {
+      "k": 1,
+      "tout": 0.6211111111111111,
+      "valid": 0.6386946386946387,
+      "test": 0.5833333333333333
+    },
+    {
+      "k": 2,
+      "tout": 0.6822222222222222,
+      "valid": 0.6736596736596736,
+      "test": 0.6785714285714286
+    },
+    {
+      "k": 3,
+      "tout": 0.7277777777777777,
+      "valid": 0.6946386946386947,
+      "test": 0.7738095238095238
+    },
+    {
+      "k": 4,
+      "tout": 0.7233333333333333,
+      "valid": 0.6876456876456877,
+      "test": 0.7738095238095238
+    },
+    {
+      "k": 5,
+      "tout": 0.75,
+      "valid": 0.6923076923076923,
+      "test": 0.8333333333333334
+    },
+    {
+      "k": 6,
+      "tout": 0.741111111111111,
+      "valid": 0.717948717948718,
+      "test": 0.8095238095238094
+    },
+    {
+      "k": 7,
+      "tout": 0.7166666666666667,
+      "valid": 0.655011655011655,
+      "test": 0.8809523809523809
+    },
+    {
+      "k": 8,
+      "tout": 0.74,
+      "valid": 0.7156177156177156,
+      "test": 0.8095238095238094
+    }
+  ],
+  "selection_valid": {
+    "k_choisi_sur_valid": 6,
+    "auroc_test_k_choisi_sur_valid": 0.8095238095238094,
+    "auroc_test_k6": 0.8095238095238094,
+    "auroc_test_k1": 0.5833333333333333,
+    "variante_choisie_sur_valid": "aligne_k6",
+    "plateau_k3_k8": [
+      0.7166666666666667,
+      0.75
+    ]
+  },
+  "comparaison_074_077": {
+    "difference": 0.026666666666666727,
+    "ic95": [
+      -0.05780555555555569,
+      0.12111111111111106
+    ],
+    "part_ou_b_gagne": 0.7144,
+    "auroc_retenu": 0.741111111111111,
+    "auroc_aligne": 0.7677777777777778
+  },
+  "seuils": [
+    {
+      "quantile": 0.7,
+      "seuil": 3.570881451263306,
+      "defauts_detectes": 41,
+      "defauts": 60,
+      "rappel": 0.6833333333333333,
+      "fausses_alertes_loo": 5,
+      "sains": 15
+    },
+    {
+      "quantile": 0.8,
+      "seuil": 5.901870438030042,
+      "defauts_detectes": 28,
+      "defauts": 60,
+      "rappel": 0.4666666666666667,
+      "fausses_alertes_loo": 4,
+      "sains": 15
+    },
+    {
+      "quantile": 0.9,
+      "seuil": 11.367108209560845,
+      "defauts_detectes": 15,
+      "defauts": 60,
+      "rappel": 0.25,
+      "fausses_alertes_loo": 2,
+      "sains": 15
+    },
+    {
+      "quantile": 0.95,
+      "seuil": 75.37584904007252,
+      "defauts_detectes": 9,
+      "defauts": 60,
+      "rappel": 0.15,
+      "fausses_alertes_loo": 1,
+      "sains": 15
+    }
+  ],
+  "seuil_valid_test": {
+    "seuil_fixe_sur_valid": 5.805970871319168,
+    "photos_saines_valid": 11,
+    "test_defauts_detectes": 10,
+    "test_defauts": 21,
+    "test_fausses_alertes": 1,
+    "test_sains": 4
+  },
+  "recommandation": {
+    "seuil_orange": 5.901870438030042,
+    "seuil_rouge": 216.82480508175354,
+    "repartition": {
+      "sain": {
+        "vert": 11,
+        "orange": 3,
+        "rouge": 1
+      },
+      "defaut": {
+        "vert": 32,
+        "orange": 23,
+        "rouge": 5
+      }
+    },
+    "par_type": {
+      "Sain": {
+        "vert": 11,
+        "orange": 3,
+        "rouge": 1
+      },
+      "Pare-brise manquant": {
+        "vert": 3,
+        "orange": 7,
+        "rouge": 3
+      },
+      "Pare-chocs avant manquant": {
+        "vert": 15,
+        "orange": 4,
+        "rouge": 2
+      },
+      "Pare-chocs arrière manquant": {
+        "vert": 7,
+        "orange": 3,
+        "rouge": 0
+      },
+      "Roue manquante": {
+        "vert": 7,
+        "orange": 9,
+        "rouge": 0
+      }
+    }
+  },
+  "verif_reproduction_auroc": 0.741111111111111,
+  "duree_secondes": 45
+}

@@ -1,0 +1,55 @@
+{
+  "dataset": {
+    "entrainement_sain": 258,
+    "entrainement_non_pivote": 102,
+    "part_pivotee_entrainement": 0.6046511627906976,
+    "part_pivotee_evaluation": 0.0,
+    "evaluation": 75,
+    "evaluation_saines": 15,
+    "evaluation_defauts": 60
+  },
+  "configuration": {
+    "features": "SIFT dense (grille 8×8)",
+    "algorithm": "OneClassSVM",
+    "k": 6
+  },
+  "calibration": {
+    "quantile": 0.8,
+    "photos_saines": 15,
+    "methode": "quantile des scores de photos saines hors entraînement ; fausses alertes en leave-one-out"
+  },
+  "final": {
+    "auroc": 0.741111111111111,
+    "ic95": [
+      0.5777222222222221,
+      0.8811111111111111
+    ],
+    "seuil": 5.901870438030042,
+    "rappel": 0.4666666666666667,
+    "taux_fausses_alertes": 0.26666666666666666,
+    "exactitude_equilibree": 0.6,
+    "TN": 11,
+    "FP": 4,
+    "FN": 32,
+    "TP": 28
+  },
+  "version3": {
+    "auroc": 0.5744444444444444,
+    "ic95": [
+      0.41333333333333333,
+      0.7300277777777776
+    ]
+  },
+  "localisation": {
+    "photos": 60,
+    "zone_1": 0.5666666666666667,
+    "hasard_zone_1": 0.21274279539384047,
+    "top3": 0.75,
+    "hasard_top3": 0.4995309135514196
+  },
+  "alignement": {
+    "ORB + RANSAC": 311,
+    "ECC": 22
+  },
+  "duree_secondes": 295
+}

@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOYSITIVE · Soutenance · Sujet 16</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E %3Ccircle cx='15' cy='17' r='10' fill='%23e89a2c'/%3E %3Ccircle cx='49' cy='17' r='10' fill='%23e89a2c'/%3E %3Ccircle cx='15' cy='17' r='5' fill='%23ffd98a'/%3E %3Ccircle cx='32' cy='36' r='23' fill='%23f6b445'/%3E %3Cellipse cx='32' cy='45' rx='11.5' ry='8.5' fill='%23ffe6b0'/%3E %3Ccircle cx='18.5' cy='40.5' r='3.2' fill='%23ff8a7a' opacity='.55'/%3E %3Ccircle cx='45.5' cy='40.5' r='3.2' fill='%23ff8a7a' opacity='.55'/%3E %3Ccircle cx='23.5' cy='32' r='2.9' fill='%231c1548'/%3E %3Ccircle cx='40.5' cy='32' r='2.9' fill='%231c1548'/%3E %3Ccircle cx='24.4' cy='31' r='.95' fill='%23fff'/%3E %3Ccircle cx='41.4' cy='31' r='.95' fill='%23fff'/%3E %3Cellipse cx='32' cy='41' rx='4.3' ry='3.2' fill='%231c1548'/%3E %3Cpath d='M32 44v3.2M27.5 47.6q4.5 3.4 9 0' fill='none' stroke='%231c1548' stroke-width='1.8' stroke-linecap='round'/%3E %3Cg transform='rotate(-14 49 17)'%3E %3Crect x='42.8' y='10.8' width='12.4' height='12.4' rx='2.6' fill='%23e0399b'/%3E %3Crect x='44.7' y='12.7' width='8.6' height='8.6' rx='1.4' fill='none' stroke='%23fff' stroke-width='1.2' stroke-dasharray='2.1 1.5'/%3E %3C/g%3E %3C/svg%3E">
+<style>
+:root{
+  --bg:#f4f3fa; --card:#ffffff; --ink:#1d1b3a; --muted:#5f5c7d; --line:#e5e3f1;
+  --primary:#5b3fd9; --primary-soft:#efebff; --dark:#1c1548; --accent:#ffc83d; --accent-soft:#fff4d1;
+  --healthy:#257de0; --healthy-soft:#e7f0fc; --defect:#f47230; --defect-soft:#fdebe1; --alert:#d4460c;
+  --annot:#e0399b; --gray:#9a97b0;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45}
+body.zoom main{zoom:1.12}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1c1548 0%,#30228f 55%,#5b3fd9 100%);color:#f1efff;display:flex;align-items:center;gap:22px;padding:11px 26px;box-shadow:0 4px 18px #1c154833}
+.brand{font-weight:800;font-size:22px;letter-spacing:.05em;white-space:nowrap;line-height:1.15}
+.brand em{font-style:normal;color:var(--accent)}
+.brandbox{display:flex;align-items:center;gap:11px}
+.logo{width:44px;height:44px;flex:none;filter:drop-shadow(0 3px 6px #0005);transition:transform .3s}
+.brandbox:hover .logo{transform:rotate(-10deg) scale(1.08)}
+.sub{font-size:12.5px;color:#cfc8ff;line-height:1.25}
+nav{display:flex;gap:6px;margin-left:auto;flex-wrap:nowrap;align-items:center}
+nav button{white-space:nowrap;background:#ffffff12;border:1px solid #ffffff30;color:#f1efff;padding:7px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;transition:.2s}
+nav button:hover{border-color:var(--accent);background:#ffffff22}
+nav button.on{background:var(--accent);color:var(--dark);border-color:var(--accent);font-weight:700;box-shadow:0 3px 12px #ffc83d55}
+nav button.icon{padding:7px 11px}
+main{padding:20px 26px 34px;max-width:1520px;margin:0 auto}
+section.tab{display:none}
+section.tab.on{display:block;animation:rise .35s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.96);opacity:.4}100%{transform:none;opacity:1}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 1px 2px #1d1b3a08,0 8px 26px #1d1b3a0c}
+h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
+h3{font-size:16px;margin:0 0 10px}
+.eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--primary);text-transform:uppercase}
+.lead{color:var(--muted);margin:2px 0 14px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 13px;border-radius:10px;cursor:pointer;transition:.15s}
+.btn:hover{border-color:var(--primary);color:var(--primary)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:650;box-shadow:0 4px 14px #5b3fd944}
+.btn.primary:hover{background:#4a2fc4;color:#fff}
+kbd{font:12px/1 Consolas,monospace;background:#fff;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:2px 5px}
+
+/* --- inspection live --- */
+.live{display:grid;grid-template-columns:300px 1fr;gap:16px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{font:inherit;font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--primary)}
+.chip.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;max-height:calc(100vh - 290px);overflow:auto;padding:4px}
+.thumb{position:relative;border-radius:10px;overflow:hidden;cursor:pointer;outline:3px solid transparent;outline-offset:1px;transition:.15s;border:2px solid transparent}
+.thumb:hover{transform:translateY(-2px)}
+.thumb img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.thumb.alert{border-color:var(--defect)}
+.thumb.sel{outline-color:var(--primary);transform:scale(1.05)}
+.thumb .dot{position:absolute;right:4px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--alert);box-shadow:0 0 0 2px #fff}
+.legendline{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+.sw{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-2px;margin-right:4px}
+.topline{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.verdict{border-radius:14px;padding:12px 16px;min-width:330px;border:1px solid;animation:pop .35s ease both}
+.verdict b{font-size:18px;display:block}
+.verdict.alert{background:var(--defect-soft);border-color:#f6b791;color:#7a2a07}
+.verdict.ok{background:var(--healthy-soft);border-color:#a9c9f1;color:#10386a}
+.stepper{display:flex;gap:8px;margin:14px 0 12px;flex-wrap:wrap;align-items:center}
+.step{font:inherit;display:flex;gap:9px;align-items:center;border:1px solid var(--line);background:#fff;border-radius:12px;padding:8px 13px;cursor:pointer;transition:.2s;color:var(--muted)}
+.step .n{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f0eff7;font-weight:800;color:var(--muted);transition:.2s}
+.step.on{border-color:var(--primary);color:var(--ink);box-shadow:0 0 0 3px #5b3fd922}
+.step.on .n{background:var(--primary);color:#fff}
+.step.done .n{background:var(--accent);color:var(--dark)}
+.phase{min-height:330px}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.flow .arrow{font-size:22px;color:var(--gray)}
+figure{margin:0;text-align:center;animation:pop .4s ease both}
+figure img{display:block;border-radius:12px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;max-width:190px;margin-left:auto;margin-right:auto}
+.fig160 img{width:170px;height:170px;object-fit:cover}
+.fig200 img{width:210px;height:210px;object-fit:cover}
+.flow figure:nth-child(3){animation-delay:.08s}.flow figure:nth-child(5){animation-delay:.16s}.flow figure:nth-child(7){animation-delay:.24s}
+.explain{background:#f7f5ff;border-left:4px solid var(--primary);border-radius:10px;padding:10px 14px;margin-top:14px;font-size:14px}
+.explain b{color:var(--dark)}
+/* comparateur glissant */
+.cmp{position:relative;width:280px;height:280px;border-radius:14px;overflow:hidden;cursor:ew-resize;user-select:none;touch-action:none;box-shadow:0 0 0 1px var(--line),0 8px 22px #1d1b3a1f;--pos:50%}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0}
+.cmp img.top{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 6px #0006}
+.cmp .bar span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:16px;box-shadow:0 2px 10px #0005}
+.cmp .tag{position:absolute;bottom:8px;font-size:11.5px;padding:3px 8px;border-radius:999px;background:#1c1548cc;color:#fff}
+.cmp .tag.l{left:8px}.cmp .tag.r{right:8px;background:#257de0dd}
+.vps{display:flex;gap:8px;flex-wrap:wrap}
+.vp{border:2px solid transparent;border-radius:12px;padding:4px;text-align:center;font-size:12px;color:var(--muted);transition:.2s}
+.vp img{width:104px;height:104px;object-fit:cover;border-radius:8px;display:block}
+.vp.on{border-color:var(--primary);background:var(--primary-soft);color:var(--dark);font-weight:700;transform:translateY(-3px);box-shadow:0 6px 16px #5b3fd933}
+.p4{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}
+canvas.heat{border-radius:14px;display:block;box-shadow:0 0 0 1px var(--line),0 8px 22px #1d1b3a1f;cursor:crosshair}
+.ctrl{display:flex;flex-direction:column;gap:10px}
+.ctrl label{display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer}
+input[type=checkbox]{accent-color:var(--primary);width:16px;height:16px}
+.big{font-size:42px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.tile .v{font-size:26px;font-weight:800;color:var(--dark);line-height:1.1}
+.tile .l{font-size:12.5px;color:var(--muted)}
+#tip{position:fixed;pointer-events:none;background:var(--dark);color:#fff;font-size:12.5px;padding:6px 9px;border-radius:8px;z-index:50;opacity:0;transition:opacity .1s;max-width:260px;box-shadow:0 6px 18px #0003}
+.gauge svg,.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.cm{display:grid;grid-template-columns:110px 1fr 1fr;gap:6px;font-size:13px;margin-top:10px}
+.cm div{border-radius:10px;padding:10px;text-align:center}
+.cm .h{background:transparent;color:var(--muted);font-weight:600;padding:4px}
+.cm .c{font-size:24px;font-weight:800}
+.bars .b{display:grid;grid-template-columns:190px 1fr 74px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.bars .track{height:16px;background:#f0eff7;border-radius:6px;overflow:hidden}
+.bars .fill{height:100%;border-radius:6px;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.bars .val{font-variant-numeric:tabular-nums;text-align:right;color:var(--ink);font-weight:650}
+.phasecards .card{border-top:5px solid var(--primary);transition:.2s}
+.phasecards .card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #5b3fd922}
+.phasecards .n{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--dark);background:var(--accent);padding:2px 8px;border-radius:999px}
+.phasecards b{display:block;font-size:17px;margin:8px 0 6px}
+.phasecards p{margin:0;font-size:13.5px;color:var(--muted)}
+.biasrow{display:flex;gap:8px;align-items:center}
+.biasrow img{width:150px;height:150px;object-fit:cover;border-radius:10px;border:1px solid var(--line);transition:.2s}
+.biasrow img:hover{transform:scale(1.6);position:relative;z-index:3;box-shadow:0 10px 30px #0004}
+.biaslabel{width:150px;font-size:13.5px}
+.biaslabel .big{font-size:34px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12.5px;color:var(--muted);font-weight:650}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.inbar{height:10px;border-radius:5px;display:inline-block;vertical-align:middle;margin-right:8px}
+ul.clean{margin:6px 0;padding-left:18px}
+ul.clean li{margin:7px 0}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:4px 0 22px}
+input[type=range]{accent-color:var(--primary);width:100%}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;border:0;background:#fff;padding:6px 12px;cursor:pointer;color:var(--muted)}
+.seg button.on{background:var(--dark);color:#fff}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--primary-soft);color:var(--primary);vertical-align:2px}
+.badge.mod{background:var(--defect-soft);color:var(--alert)}
+.kpi .big{color:var(--dark);position:relative}
+.kpi{position:relative;overflow:hidden}
+.kpi:after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--accent-soft)}
+
+/* --- défi jury --- */
+.defi{display:grid;grid-template-columns:1fr 290px;gap:16px;align-items:start}
+.defi-grid{display:grid;grid-template-columns:400px 1fr;gap:26px;align-items:center}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.bigbtn{font:inherit;font-size:24px;font-weight:800;border:0;border-radius:18px;padding:22px 14px;cursor:pointer;color:#fff;transition:.15s;display:flex;flex-direction:column;align-items:center;gap:4px}
+.bigbtn small{font-size:13px;font-weight:500;opacity:.9}
+.bigbtn:hover{transform:translateY(-3px) scale(1.02)}
+.bigbtn.ok{background:linear-gradient(135deg,#3b8ff0,#1f68c4);box-shadow:0 8px 22px #257de055}
+.bigbtn.ko{background:linear-gradient(135deg,#ff8a4c,#e2591f);box-shadow:0 8px 22px #f4723055}
+.res{display:grid;grid-template-columns:90px 1fr auto;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#f7f6fc;margin-top:10px;animation:pop .4s ease both}
+.res:nth-child(3){animation-delay:.5s}.res:nth-child(4){animation-delay:1s}
+.res .who{font-weight:800;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.res .ans{font-size:19px;font-weight:700}
+.res.truth{background:var(--accent-soft)}
+.good{color:#fff;background:var(--healthy);padding:4px 10px;border-radius:999px;font-weight:700;font-size:13px}
+.bad{color:#fff;background:var(--alert);padding:4px 10px;border-radius:999px;font-weight:700;font-size:13px}
+.score{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:8px;margin:6px 0 14px}
+.score .who,.finalscore .who{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.score .pts{font-size:46px;font-weight:800;color:var(--dark);line-height:1}
+.score .vs,.finalscore .vs{color:var(--gray);font-weight:700}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.pd{width:20px;height:20px;border-radius:50%;background:#ecebf4;transition:.2s}
+.pd.done{background:var(--primary)}
+.pd.cur{background:var(--accent);box-shadow:0 0 0 4px #ffc83d55}
+.final{text-align:center;padding:10px 0}
+.finalscore{display:flex;justify-content:center;align-items:center;gap:34px;margin:12px 0}
+.finalscore .pts{font-size:72px;font-weight:800;color:var(--dark);line-height:1}
+.finalscore .pts small{font-size:24px;color:var(--muted)}
+.finalmsg{font-size:17px;max-width:720px;margin:6px auto 16px}
+.recap{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin:10px 0 18px}
+.rc{font-size:11.5px;color:var(--muted)}
+.rc img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block;margin-bottom:4px}
+
+/* --- accueil --- */
+.hero{display:grid;grid-template-columns:1fr 230px;gap:24px;align-items:center;background:linear-gradient(120deg,#fff 0%,#fff 55%,#f1edff 100%);padding:30px 34px}
+.hero h1{font-size:40px;line-height:1.1;margin:8px 0 10px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero .lead{font-size:17px;max-width:760px}
+.biglogo{width:210px;height:210px;filter:drop-shadow(0 14px 26px #5b3fd955);animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn.xl{font-size:17px;padding:13px 22px;border-radius:14px}
+.home2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.home2 ul{margin:4px 0 0;padding-left:20px}.home2 li{margin:7px 0}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px;position:relative}
+.how .st{background:#f7f6fc;border-radius:16px;padding:16px;position:relative}
+.how .st .ic{font-size:30px}
+.how .st > b{display:block;margin:6px 0 4px;font-size:16px}
+.how .st p{margin:0;font-size:13.5px;color:var(--muted)}
+.how .st .ph{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:700;color:var(--primary);background:var(--primary-soft);padding:2px 8px;border-radius:999px}
+.how .st:not(:last-child):after{content:"→";position:absolute;right:-13px;top:44%;font-size:20px;color:var(--gray);z-index:2}
+.homekpi .big{font-size:36px}
+/* --- Toy Doctor --- */
+.viewseg{display:inline-flex;background:#f0eff7;border-radius:12px;padding:4px;gap:4px;flex:none}
+.viewseg button{font:inherit;font-size:14px;border:0;background:transparent;padding:8px 13px;border-radius:9px;cursor:pointer;color:var(--muted);font-weight:600}
+.viewseg button.on{background:#fff;color:var(--primary);box-shadow:0 2px 8px #1d1b3a1a}
+.doctitle{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--primary);text-transform:uppercase;margin:14px 0 8px}
+.diag{display:grid;grid-template-columns:repeat(3,minmax(0,235px));gap:18px;justify-content:center}
+.dfig img,.dfig canvas{width:100%;aspect-ratio:1;height:auto;object-fit:cover;border-radius:14px;display:block;box-shadow:0 0 0 1px var(--line),0 8px 22px #1d1b3a14}
+.dfig figcaption{max-width:none;font-size:13px}
+.banner{margin-top:14px;border-radius:14px;padding:13px 18px;font-size:19px;font-weight:800;display:flex;align-items:center;gap:10px;animation:pop .35s ease both}
+.banner.vert{background:#e3f6ea;color:#14532d;border:1px solid #9fd8b4}
+.banner.orange{background:#fff1e0;color:#8a3b00;border:1px solid #f6c48d}
+.banner.rouge{background:#fde4e4;color:#8f1d1d;border:1px solid #f2a7a7}
+.reco{margin-top:10px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.reco .lv{border-radius:12px;padding:9px 12px;font-size:13.5px;border:2px solid transparent;opacity:.42;background:#f7f6fc;transition:.25s}
+.reco .lv b{display:block;font-size:14px}
+.reco .lv.on{opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px #1d1b3a1a}
+.reco .lv.vert.on{border-color:#2f9e5b;background:#effaf3}.reco .lv.orange.on{border-color:#f08c00;background:#fff6ea}.reco .lv.rouge.on{border-color:#d63232;background:#fff0f0}
+.reco .who{grid-column:1/-1;font-size:13px;color:var(--muted);margin-top:2px}
+.diagbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.pill{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.pill.vert{background:#e3f6ea;color:#14532d}.pill.orange{background:#fff1e0;color:#8a3b00}.pill.rouge{background:#fde4e4;color:#8f1d1d}
+/* --- justifications --- */
+.just .card{border-left:5px solid var(--accent)}
+.just h3{font-size:17px}
+.just p{font-size:14px;margin:8px 0}
+.just table{font-size:13.5px}
+.just td,.just th{padding:6px 8px}
+.just tr.hl td{background:#f3f0ff;font-weight:700}
+.verdictline{display:inline-block;margin-top:6px;font-weight:700;color:var(--dark);background:var(--accent-soft);padding:6px 10px;border-radius:10px;font-size:14px}
+.recotab td,.recotab th{text-align:center}.recotab td:first-child,.recotab th:first-child{text-align:left}
+@media (max-width:1350px){header{gap:14px;padding:10px 16px}.sub.team{display:none}nav button{padding:6px 11px;font-size:13.5px}}
+@media (max-width:980px){.brand + .sub{display:none}nav button{padding:5px 8px;font-size:12.5px}}
+@media (max-width:1250px){.brand + .sub{display:none}nav button{padding:5px 9px;font-size:13px}}
+@media (max-width:1100px){.hero{grid-template-columns:1fr}.biglogo{display:none}.how{grid-template-columns:1fr 1fr}.home2,.diag{grid-template-columns:1fr}.live,.defi{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.defi-grid{grid-template-columns:1fr}.recap{grid-template-columns:repeat(5,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brandbox"><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Logo TOYSITIVE : ourson en peluche avec une oreille recousue"> <circle cx="15" cy="17" r="10" fill="#e89a2c"/> <circle cx="49" cy="17" r="10" fill="#e89a2c"/> <circle cx="15" cy="17" r="5" fill="#ffd98a"/> <circle cx="32" cy="36" r="23" fill="#f6b445"/> <ellipse cx="32" cy="45" rx="11.5" ry="8.5" fill="#ffe6b0"/> <circle cx="18.5" cy="40.5" r="3.2" fill="#ff8a7a" opacity=".55"/> <circle cx="45.5" cy="40.5" r="3.2" fill="#ff8a7a" opacity=".55"/> <circle cx="23.5" cy="32" r="2.9" fill="#1c1548"/> <circle cx="40.5" cy="32" r="2.9" fill="#1c1548"/> <circle cx="24.4" cy="31" r=".95" fill="#fff"/> <circle cx="41.4" cy="31" r=".95" fill="#fff"/> <ellipse cx="32" cy="41" rx="4.3" ry="3.2" fill="#1c1548"/> <path d="M32 44v3.2M27.5 47.6q4.5 3.4 9 0" fill="none" stroke="#1c1548" stroke-width="1.8" stroke-linecap="round"/> <g transform="rotate(-14 49 17)"> <rect x="42.8" y="10.8" width="12.4" height="12.4" rx="2.6" fill="#e0399b"/> <rect x="44.7" y="12.7" width="8.6" height="8.6" rx="1.4" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="2.1 1.5"/> </g> </svg><div><div class="brand">TOY<em>SITIVE</em></div><div class="sub">Une seconde vie pour chaque jouet</div></div></div>
+  <div class="sub team">Sujet 16 · Visual Anomaly Detection<br>Lina · Asmae · Adam</div>
+  <nav id="nav">
+    <button data-tab="home" class="on">🏠 Accueil</button>
+    <button data-tab="live">① Inspection</button>
+    <button data-tab="defi">② Défi IA</button>
+    <button data-tab="thr">③ Seuil</button>
+    <button data-tab="method">④ Méthode</button>
+    <button data-tab="results">⑤ Résultats</button>
+    <button data-tab="limits">⑥ Limites</button>
+    <button class="icon" id="zoomBtn" title="Agrandir / réduire pour le projecteur">🔍</button>
+  </nav>
+</header>
+
+<main>
+<!-- ============================================================ 0. ACCUEIL -->
+<section class="tab on" id="tab-home">
+  <div class="card hero">
+    <div>
+      <div class="eyebrow">Sujet 16 · Visual Anomaly Detection · Lina · Asmae · Adam</div>
+      <h1>Une seconde vie<br>pour <em>chaque jouet</em></h1>
+      <p class="lead">TOYSITIVE aide les associations à inspecter les jouets d'occasion avant de les redistribuer aux enfants : l'IA repère les jouets suspects et montre où regarder. <b>Le bénévole décide.</b></p>
+      <div class="cta"><button class="btn primary xl" data-go="live">🔍 Inspecter un jouet</button><button class="btn xl" data-go="defi">🎮 Défi : vous contre l'IA</button></div>
+    </div>
+    <svg class="biglogo" viewBox="0 0 64 64" role="img" aria-label="Logo TOYSITIVE : ourson en peluche avec une oreille recousue"> <circle cx="15" cy="17" r="10" fill="#e89a2c"/> <circle cx="49" cy="17" r="10" fill="#e89a2c"/> <circle cx="15" cy="17" r="5" fill="#ffd98a"/> <circle cx="32" cy="36" r="23" fill="#f6b445"/> <ellipse cx="32" cy="45" rx="11.5" ry="8.5" fill="#ffe6b0"/> <circle cx="18.5" cy="40.5" r="3.2" fill="#ff8a7a" opacity=".55"/> <circle cx="45.5" cy="40.5" r="3.2" fill="#ff8a7a" opacity=".55"/> <circle cx="23.5" cy="32" r="2.9" fill="#1c1548"/> <circle cx="40.5" cy="32" r="2.9" fill="#1c1548"/> <circle cx="24.4" cy="31" r=".95" fill="#fff"/> <circle cx="41.4" cy="31" r=".95" fill="#fff"/> <ellipse cx="32" cy="41" rx="4.3" ry="3.2" fill="#1c1548"/> <path d="M32 44v3.2M27.5 47.6q4.5 3.4 9 0" fill="none" stroke="#1c1548" stroke-width="1.8" stroke-linecap="round"/> <g transform="rotate(-14 49 17)"> <rect x="42.8" y="10.8" width="12.4" height="12.4" rx="2.6" fill="#e0399b"/> <rect x="44.7" y="12.7" width="8.6" height="8.6" rx="1.4" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="2.1 1.5"/> </g> </svg>
+  </div>
+  <div class="home2">
+    <div class="card"><h3>🤝 La problématique sociale</h3><ul>
+      <li>Les associations reçoivent de nombreux jouets d'occasion, en état très variable.</li>
+      <li>Le tri se fait à la main, par des bénévoles souvent pressés : une pièce manquante peut passer inaperçue.</li>
+      <li>Un jouet abîmé peut décevoir un enfant, voire présenter un risque.</li>
+      <li>Jeter « par précaution », c'est du gaspillage : beaucoup de jouets peuvent être réparés.</li>
+    </ul></div>
+    <div class="card"><h3>🎯 Notre objectif</h3><ul>
+      <li><b>Aider au tri</b> : signaler automatiquement les jouets suspects.</li>
+      <li><b>Montrer où regarder</b> : la zone de l'écart est localisée sur la photo.</li>
+      <li><b>Réparer plutôt que jeter</b> : orienter vers la réparation, dans une logique d'économie circulaire.</li>
+      <li><b>Rester un outil d'aide</b> : la décision finale appartient toujours au bénévole.</li>
+    </ul></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>⚙️ Comment ça marche ?</h3>
+    <div class="how">
+      <div class="st"><div class="ic">📷</div><b>1. Photo du jouet</b><p>Le bénévole photographie le jouet donné. Il est recadré, débruité et aligné.</p><span class="ph">Phase 1 · prétraitement</span></div>
+      <div class="st"><div class="ic">🧸</div><b>2. Comparaison au « sain »</b><p>L'IA a appris <b>uniquement</b> à quoi ressemble un jouet sain : jamais un seul défaut.</p><span class="ph">Phases 2 et 3 · ORB/SIFT, One-Class SVM</span></div>
+      <div class="st"><div class="ic">🔥</div><b>3. Zone suspecte</b><p>Tout écart trop grand au sain est signalé, et la zone concernée est localisée.</p><span class="ph">Phase 4 · reconnaissance</span></div>
+      <div class="st"><div class="ic">🟢🟠🔴</div><b>4. Recommandation</b><p>Redistribuer, vérifier / réparer, ou mettre de côté. Le bénévole décide.</p><span class="ph">Utilité sociale</span></div>
+    </div>
+  </div>
+  <div class="grid4" style="margin-top:16px" id="homeKpis"></div>
+</section>
+
+<!-- ============================================================ 1. INSPECTION LIVE -->
+<section class="tab" id="tab-live">
+  <div class="live">
+    <div class="card">
+      <div class="eyebrow">75 photos jamais vues à l'entraînement</div>
+      <h3 style="margin-top:4px">Choisir un jouet</h3>
+      <div class="chips" id="chips"></div>
+      <div class="thumbs" id="thumbs"></div>
+      <div class="legendline"><span><span class="sw" style="background:var(--defect)"></span>alerte au seuil actuel</span><span><span class="sw" style="border:2px solid var(--primary)"></span>photo affichée</span></div>
+    </div>
+    <div class="card">
+      <div class="topline">
+        <div>
+          <div class="eyebrow" id="pmeta"></div>
+          <h2 id="pname"></h2>
+          <div class="small muted" id="ptruth"></div>
+        </div>
+        <div class="viewseg" id="viewSeg"><button data-v="diag" class="on">🩺 Diagnostic</button><button data-v="phases">🔬 Les 4 phases</button></div>
+      </div>
+      <div id="viewDiag">
+        <div class="doctitle">Toy Doctor — Diagnostic visuel</div>
+        <div class="diag">
+          <figure class="dfig"><img id="dRef" alt="Référence saine"><figcaption><b>Référence saine</b> · le jouet sain le plus proche</figcaption></figure>
+          <figure class="dfig"><img id="dQuery" alt="Jouet inspecté"><figcaption><b>Jouet inspecté</b> · photo du don</figcaption></figure>
+          <figure class="dfig"><canvas id="dZone" class="heat" width="320" height="320" aria-label="Zone suspecte"></canvas><figcaption><b>Zone suspecte</b> · anomalie localisée (cadre n°1)</figcaption></figure>
+        </div>
+        <div class="banner" id="dBanner"></div>
+        <div class="reco" id="dReco"></div>
+        <div class="gauge" id="gauge" style="margin-top:8px"></div>
+        <div class="diagbtns"><button class="btn primary" id="toPhases">🔬 Comment l'IA a décidé : les 4 phases du sujet →</button><button class="btn revealBtn">Révéler la vérité</button></div>
+      </div>
+      <div id="viewPhases" hidden>
+      <div class="stepper" id="stepper">
+        <button class="step" data-p="1"><span class="n">1</span>Prétraitement</button>
+        <button class="step" data-p="2"><span class="n">2</span>Caractéristiques</button>
+        <button class="step" data-p="3"><span class="n">3</span>Apprentissage</button>
+        <button class="step" data-p="4"><span class="n">4</span>Reconnaissance</button>
+        <button class="btn primary" id="play" style="margin-left:auto">▶ Lecture auto</button>
+        <button class="btn revealBtn">Révéler la vérité</button>
+      </div>
+      <div class="phase" id="phase"></div>
+      </div>
+      <div class="small muted" style="margin-top:10px"><kbd>V</kbd> diagnostic / phases · <kbd>←</kbd> <kbd>→</kbd> phases · <kbd>↑</kbd> <kbd>↓</kbd> photo · <kbd>Espace</kbd> lecture auto · <kbd>R</kbd> vérité · <kbd>0</kbd>–<kbd>6</kbd> onglets</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 2. DEFI -->
+<section class="tab" id="tab-defi">
+  <div class="eyebrow">Défi interactif</div>
+  <h2>Vous contre l'IA : ce jouet peut-il être redistribué ?</h2>
+  <p class="lead">10 photos jamais vues (5 saines, 5 avec défaut), tirées au hasard. Le jury répond d'abord, puis l'IA et la vérité sont révélées.</p>
+  <div class="defi">
+    <div class="card" id="defiMain"></div>
+    <div class="card">
+      <h3>Score</h3>
+      <div class="score"><div><div class="who">Jury</div><div class="pts" id="ptsH">0</div></div><div class="vs">vs</div><div><div class="who">IA</div><div class="pts" id="ptsA">0</div></div></div>
+      <div class="dots" id="defiDots"></div>
+      <button class="btn" id="defiNew" style="width:100%">↻ Nouvelle partie</button>
+      <p class="small muted" style="margin-bottom:0"><kbd>S</kbd> sain · <kbd>D</kbd> défaut · <kbd>Entrée</kbd> suivant</p>
+      <p class="small muted">L'IA n'a <b>jamais vu un seul défaut</b> : elle a seulement appris à quoi ressemble un jouet sain.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 3. SEUIL -->
+<section class="tab" id="tab-thr">
+  <div class="eyebrow">Phase 4 · Décision</div>
+  <h2>Où placer la frontière entre « normal » et « anomalie » ?</h2>
+  <p class="lead">Fais glisser le seuil : chaque point est une photo d'évaluation. Le modèle n'a jamais vu de défaut ; le seuil officiel accepte <b id="qtxt"></b> des jouets sains.</p>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <h3 style="margin:0">Scores d'anomalie des 75 photos <span class="badge" id="thrBadge"></span></h3>
+      <div style="display:flex;gap:8px;align-items:center"><span class="small muted">Seuil :</span><b id="thrVal" style="font-size:18px;min-width:60px"></b><button class="btn" id="thrReset">Seuil officiel</button></div>
+    </div>
+    <div class="chart" id="strip"></div>
+    <input type="range" id="thrRange" min="0" max="1000" step="1" aria-label="Seuil">
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Au seuil choisi</h3>
+      <div class="tiles" id="thrTiles"></div>
+      <div class="cm" id="cm"></div>
+      <p class="small muted" id="thrNote" style="margin-bottom:0"></p>
+    </div>
+    <div class="card">
+      <h3>Courbe ROC · le point bouge avec le seuil</h3>
+      <div class="chart" id="roc"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Quels défauts déclenchent une alerte ?</h3>
+    <div class="bars" id="perType"></div>
+  </div>
+</section>
+
+<!-- ============================================================ 4. METHODE -->
+<section class="tab" id="tab-method">
+  <div class="eyebrow">Les 4 phases du sujet</div>
+  <h2>Une détection d'anomalies sans réseau de neurones</h2>
+  <p class="lead">Ce que demande le sujet, et ce que nous en avons fait.</p>
+  <div class="grid4 phasecards" id="phasecards"></div>
+
+  <div class="card" style="margin-top:16px">
+    <div class="eyebrow">Découverte</div>
+    <h3>Un biais caché dans les données Roboflow <span class="small muted" style="font-weight:400">· survole une photo pour l'agrandir</span></h3>
+    <div id="bias"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div><div class="eyebrow">Phase 2</div><h3 style="margin:2px 0 0">Quel descripteur sépare le mieux sain et défaut ?</h3></div>
+        <div class="seg" id="algoSeg"><button class="on" data-a="One-Class SVM">One-Class SVM</button><button data-a="Isolation Forest">Isolation Forest</button></div>
+      </div>
+      <div class="legendline"><span><span class="sw" style="background:var(--gray)"></span>un seul modèle pour toutes les vues</span><span><span class="sw" style="background:var(--primary)"></span>un expert par point de vue</span><span>┆ hasard = 0,5 · trait : IC 95 %</span></div>
+      <div class="chart" id="bench"></div>
+    </div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div><div class="eyebrow">Phase 3</div><h3 style="margin:2px 0 0">Combien de points de vue ? <span class="small muted" style="font-weight:400">· glisse le curseur</span></h3></div>
+        <div class="seg" id="famSeg"><button class="on" data-f="SIFT dense (grille 8×8)">SIFT dense</button><button data-f="Histogrammes par zones">Histogrammes</button></div>
+      </div>
+      <div class="chart" id="kchart"></div>
+      <input type="range" id="kRange" min="1" max="8" step="1" value="6" aria-label="Nombre de points de vue">
+      <div id="kRead" class="small" style="margin-top:6px"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="eyebrow">Phase 3</div>
+    <h3>Les points de vue appris sur les photos saines (KMeans)</h3>
+    <div class="vps" id="vpsAll"></div>
+  </div>
+</section>
+
+<!-- ============================================================ 5. RESULTATS -->
+<section class="tab" id="tab-results">
+  <div class="eyebrow">Évaluation sur 75 photos jamais vues</div>
+  <h2>Résultats</h2>
+  <p class="lead" id="protocol"></p>
+  <div class="grid4" id="kpis"></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Localisation : la zone désignée tombe-t-elle sur le vrai défaut ?</h3>
+      <div class="bars" id="locBars"></div>
+      <p class="small muted" style="margin-bottom:0">Le hasard tire ses cases parmi les mêmes cases autorisées (sur le jouet, hors bord). Annotations utilisées uniquement pour mesurer.</p>
+    </div>
+    <div class="card">
+      <h3>Détection par type de défaut (seuil officiel)</h3>
+      <div class="bars" id="offType"></div>
+      <p class="small muted" style="margin-bottom:0">Fausses alertes estimées en leave-one-out : chaque photo saine est jugée avec un seuil calculé sans elle.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px" id="recoCard">
+    <h3>🟢🟠🔴 Recommandations au bénévole : répartition des 75 photos</h3>
+    <div id="recoTable"></div>
+  </div>
+  <div style="margin-top:24px" id="justifBlock">
+    <div class="eyebrow">Justifications scientifiques</div>
+    <h2>Les questions qu'on s'est posées, et nos réponses</h2>
+    <div class="grid2 just" id="justif" style="margin-top:10px"></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Ce que chaque choix apporte (même protocole, une seule composante change)</h3>
+    <table id="ablation"></table>
+  </div>
+</section>
+
+<!-- ============================================================ 6. LIMITES -->
+<section class="tab" id="tab-limits">
+  <div class="eyebrow">Regard critique</div>
+  <h2>Limites et suite</h2>
+  <p class="lead">Ce que le prototype fait, ce qu'il ne fait pas encore.</p>
+  <div class="grid2" style="margin-top:0">
+    <div class="card">
+      <h3>Limites assumées</h3>
+      <ul class="clean" id="limitsList"></ul>
+    </div>
+    <div class="card">
+      <h3>Pistes d'amélioration</h3>
+      <ul class="clean">
+        <li><b>Plus de photos saines</b>, prises sans rotation artificielle : le seuil serait plus stable.</li>
+        <li><b>Autres jouets</b> : même méthode, il suffit de photos saines du nouveau modèle.</li>
+        <li><b>Prise de vue guidée</b> (gabarit, angle fixe) : moins de variation de point de vue, donc moins d'experts nécessaires.</li>
+        <li><b>Descripteurs appris</b> (réseau pré-entraîné) en comparaison, en gardant le même protocole d'évaluation.</li>
+        <li><b>Retour des bénévoles</b> : chaque décision humaine enrichit les photos saines de référence.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Utilité sociale</h3>
+    <p style="margin:0">Aider les associations à trier les jouets donnés, repérer une pièce manquante avant la redistribution, favoriser la réparation plutôt que le gaspillage. <b>La décision finale reste toujours humaine.</b></p>
+  </div>
+</section>
+</main>
+<footer>Données : LEAN TRONIC Quality Control (EDP, Roboflow Universe, CC BY 4.0). Prototype académique — aucune certification de sécurité.</footer>
+<div id="tip"></div>
+
+<script>
+const D = /*__TOYSITIVE_DATA__*/null;
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const NS = "http://www.w3.org/2000/svg";
+const C = {healthy: "#257de0", healthySoft: "#e7f0fc", defect: "#f47230", defectSoft: "#fdebe1", primary: "#5b3fd9", primarySoft: "#efebff",
+           dark: "#1c1548", gray: "#9a97b0", line: "#e5e3f1", muted: "#5f5c7d", ink: "#1d1b3a", alert: "#d4460c", annot: "#e0399b", accent: "#ffc83d"};
+const fr = (v, d = 2) => Number(v).toFixed(d).replace(".", ",");
+const pct = v => Math.round(v * 100) + " %";
+const sl = s => Math.sign(s) * Math.log10(1 + Math.abs(s));           // échelle symlog
+const isl = t => Math.sign(t) * (Math.pow(10, Math.abs(t)) - 1);
+const TYPES = ["Sain", "Roue manquante", "Pare-brise manquant", "Pare-chocs avant manquant", "Pare-chocs arrière manquant"];
+const TABS = ["live", "defi", "thr", "method", "results", "limits"];
+const V = D.verif || null;
+const RED = V ? V.recommandation.seuil_rouge : Math.max(...D.calibration);   // rouge : plus loin du sain que tous les sains de calibration
+const LEVELS = {
+  vert: {ic: "🟢", t: "Aucune anomalie visible détectée", banner: "✓ Aucune anomalie visible détectée", a: "Le jouet peut suivre le circuit normal de redistribution, après le contrôle habituel."},
+  orange: {ic: "🟠", t: "Jouet à vérifier ou à réparer", banner: "⚠ Anomalie détectée — Vérification humaine recommandée", a: "Écart au sain détecté : vérifier la zone n°1 et réparer si une pièce manque."},
+  rouge: {ic: "🔴", t: "Jouet à mettre de côté pour inspection approfondie", banner: "⛔ Anomalie forte — Mise de côté recommandée", a: "Écart plus fort que tous les jouets sains connus : le mettre de côté pour un examen complet."}};
+const levelAt = (score, thr) => score <= thr ? "vert" : score <= RED ? "orange" : "rouge";
+const level = score => levelAt(score, S.thr);
+
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const svgRoot = (w, h) => el("svg", {viewBox: `0 0 ${w} ${h}`});
+function text(p, x, y, str, a = {}) { const t = el("text", {x, y, "font-size": 12, fill: C.muted, ...a}, p); t.textContent = str; return t; }
+const tip = $("#tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 12) + "px"; }
+function hideTip() { tip.style.opacity = 0; }
+
+// ------------------------------------------------------------------ état
+const S = {tab: "live", filter: "Tous", list: [], sel: 0, phase: 1, reveal: false, thr: D.threshold,
+           showMap: true, showTop: true, showAnnot: false, opacity: 0.75, scale: "rel", timer: null, view: "diag"};
+const items = D.items;
+const allScores = items.map(i => i.score).concat(D.calibration);
+const DOM = {lo: sl(Math.min(...allScores)) - 0.15, hi: sl(Math.max(...allScores)) + 0.15};
+const imgCache = {};
+function img(src) { if (!imgCache[src]) { const i = new Image(); i.src = src; imgCache[src] = i; } return imgCache[src]; }
+
+// ------------------------------------------------------------------ onglets
+function setTab(t) {
+  S.tab = t;
+  $$("#nav button[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
+  $$("section.tab").forEach(s => s.classList.toggle("on", s.id === "tab-" + t));
+  if (t === "thr") drawThreshold();
+  if (t === "method") { drawBench(); drawK(); }
+  if (t === "results") animateIn($("#tab-results"));
+  if (t === "defi" && !G.deck.length) newGame();
+  if (t === "live" && S.view === "diag") renderDiag(items[S.sel]);
+  window.scrollTo({top: 0});
+}
+$$("[data-go]").forEach(b => b.onclick = () => setTab(b.dataset.go));
+$$("#nav button[data-tab]").forEach(b => b.onclick = () => setTab(b.dataset.tab));
+$("#zoomBtn").onclick = () => document.body.classList.toggle("zoom");
+
+// ================================================================== CARTE DES ÉCARTS (partagée)
+function heatColor(t) {          // t ∈ [0,1] : transparent → jaune → orange → rouge
+  t = Math.max(0, Math.min(1, t));
+  const a = [255, 200, 61], b = [244, 114, 48], c = [214, 40, 70];
+  const m = t < .5 ? a.map((v, k) => v + (b[k] - v) * t * 2) : b.map((v, k) => v + (c[k] - v) * (t - .5) * 2);
+  return [m[0], m[1], m[2], Math.round(255 * Math.min(1, Math.pow(t, 1.3) * 1.1))];
+}
+function heatScale(it, scale) {  // relative : du plus petit au plus grand écart de la photo ; absolue : 0 à 3 σ
+  if (scale === "abs") return {lo: 0, hi: 3};
+  const v = []; it.z.forEach((r, i) => r.forEach((z, j) => { if (it.search[i][j]) v.push(z); }));
+  const lo = Math.min(...v), hi = Math.max(...v);
+  return {lo, hi: hi - lo < 1e-6 ? lo + 1 : hi};
+}
+function heatCanvas(it, scale) {
+  const G = D.grid, off = document.createElement("canvas"); off.width = G; off.height = G;
+  const oc = off.getContext("2d"), data = oc.createImageData(G, G), sc = heatScale(it, scale);
+  it.z.forEach((r, i) => r.forEach((z, j) => data.data.set(heatColor(it.search[i][j] ? (z - sc.lo) / (sc.hi - sc.lo) : 0), (i * G + j) * 4)));
+  oc.putImageData(data, 0, 0);
+  return off;
+}
+function strokeBox(ctx, x, y, w, h, colour, width, dash) {
+  ctx.setLineDash(dash); ctx.lineWidth = width + 3; ctx.strokeStyle = "rgba(28,21,72,.7)"; ctx.strokeRect(x, y, w, h);
+  ctx.lineWidth = width; ctx.strokeStyle = colour; ctx.strokeRect(x, y, w, h); ctx.setLineDash([]);
+}
+function paintHeat(cv, it, o) {
+  const ctx = cv.getContext("2d"), W = cv.width, cell = W / D.grid, base = img(it.img.crop);
+  if (!base.complete) { base.onload = () => paintHeat(cv, it, o); return; }
+  ctx.clearRect(0, 0, W, W); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = "high"; ctx.drawImage(base, 0, 0, W, W);
+  const lim = o.scan == null ? W : o.scan * W;
+  if (o.map && o.opacity > 0) {
+    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, lim); ctx.clip();
+    ctx.globalAlpha = o.opacity; ctx.drawImage(heatCanvas(it, o.scale), 0, 0, W, W); ctx.restore();
+  }
+  if (o.scan != null) {          // ligne de balayage
+    const g = ctx.createLinearGradient(0, lim - 50, 0, lim);
+    g.addColorStop(0, "rgba(91,63,217,0)"); g.addColorStop(1, "rgba(91,63,217,.55)");
+    ctx.fillStyle = g; ctx.fillRect(0, lim - 50, W, 50);
+    ctx.fillStyle = C.accent; ctx.fillRect(0, lim - 3, W, 4);
+    return;
+  }
+  if (o.top) it.top3.forEach(([i, j], k) => {
+    strokeBox(ctx, j * cell + 2, i * cell + 2, cell - 4, cell - 4, "#fff", k === 0 ? 4 : 2, k === 0 ? [] : [6, 4]);
+    if (k === 0) { ctx.fillStyle = C.primary; ctx.fillRect(j * cell, i * cell - 21, 36, 20); ctx.fillStyle = "#fff"; ctx.font = "bold 13px Segoe UI, sans-serif"; ctx.fillText("n°1", j * cell + 6, i * cell - 6); }
+  });
+  if (o.annot) { const k = W / D.size; it.boxes.forEach(([x, y, w, h]) => strokeBox(ctx, x * k, y * k, w * k, h * k, C.annot, 3, [9, 6])); }
+}
+let scanTok = 0;
+function scanHeat(cv, it, o, ms = 1100) {
+  const tok = ++scanTok, t0 = performance.now();
+  const step = now => {
+    if (tok !== scanTok || !cv.isConnected) return;
+    const p = (now - t0) / ms;
+    if (p >= 1) return paintHeat(cv, it, {...o, scan: null});
+    paintHeat(cv, it, {...o, scan: p}); requestAnimationFrame(step);
+  };
+  paintHeat(cv, it, {...o, scan: 0}); requestAnimationFrame(step);
+  setTimeout(() => { if (tok === scanTok && cv.isConnected) paintHeat(cv, it, {...o, scan: null}); }, ms + 200);   // filet de sécurité
+}
+function heatTip(cv, getIt) {
+  cv.onmousemove = e => {
+    const it = getIt(), G = D.grid, r = cv.getBoundingClientRect();
+    const j = Math.floor((e.clientX - r.left) / r.width * G), i = Math.floor((e.clientY - r.top) / r.height * G);
+    if (i < 0 || j < 0 || i >= G || j >= G) return hideTip();
+    showTip(e, it.search[i][j] ? `Case ligne ${i + 1}, colonne ${j + 1}<br>écart au sain : <b>${fr(it.z[i][j], 1)} σ</b>` : `Case ligne ${i + 1}, colonne ${j + 1}<br>hors zone de recherche (fond ou bord)`);
+  };
+  cv.onmouseleave = hideTip;
+}
+
+// ================================================================== 1. INSPECTION LIVE
+function buildChips() {
+  const box = $("#chips");
+  ["Tous", ...TYPES].forEach(t => {
+    const n = t === "Tous" ? items.length : items.filter(i => i.defect === t).length;
+    const b = document.createElement("button");
+    b.className = "chip"; b.dataset.f = t; b.textContent = `${t} (${n})`;
+    b.onclick = () => setFilter(t, true);
+    box.appendChild(b);
+  });
+}
+function setFilter(t, selectFirst) { S.filter = t; $$(".chip").forEach(c => c.classList.toggle("on", c.dataset.f === t)); buildThumbs(selectFirst); }
+function buildThumbs(selectFirst) {
+  S.list = items.filter(i => S.filter === "Tous" || i.defect === S.filter).map(i => i.id);
+  if (selectFirst || !S.list.includes(S.sel)) S.sel = S.list[0];
+  const box = $("#thumbs"); box.innerHTML = "";
+  S.list.forEach(id => {
+    const it = items[id];
+    const d = document.createElement("div");
+    d.className = "thumb" + (it.score > S.thr ? " alert" : "") + (id === S.sel ? " sel" : "");
+    d.title = `${it.name} · score ${fr(it.score, 1)}`;
+    d.innerHTML = `<img src="${it.img.crop}" alt="Photo ${it.name}">` + (it.score > S.thr ? '<span class="dot"></span>' : "");
+    d.onclick = () => select(id);
+    box.appendChild(d);
+  });
+  renderItem();
+}
+function select(id) { S.sel = id; S.reveal = false; S.showAnnot = false; stopPlay(); $$(".thumb").forEach((t, k) => t.classList.toggle("sel", S.list[k] === id)); renderItem(); }
+
+function renderItem() {
+  const it = items[S.sel]; if (!it) return;
+  const alert = it.score > S.thr;
+  $("#pmeta").textContent = `Photo ${it.split === "test" ? "de test" : "de validation"} · jamais vue à l'entraînement`;
+  $("#pname").textContent = it.name;
+  $("#ptruth").innerHTML = S.reveal
+    ? `Vérité (annotation du dataset) : <b style="color:${it.label ? C.alert : C.healthy}">${it.defect}</b> — ${it.label === Number(alert) ? "✓ le modèle a raison" : "✗ le modèle se trompe"}`
+    : "Vérité cachée : le modèle ne la connaît pas non plus. Appuie sur <kbd>R</kbd> pour la révéler.";
+  $$(".revealBtn").forEach(b => b.textContent = S.reveal ? "Cacher la vérité" : "Révéler la vérité");
+  drawGauge(it);
+  if (S.view === "phases") renderPhase(); else renderDiag(it);
+}
+function renderDiag(it) {
+  if (!it) return;
+  const lv = level(it.score), L = LEVELS[lv];
+  $("#dRef").src = it.img.ref; $("#dQuery").src = it.img.crop;
+  const b = $("#dBanner"); b.className = "banner"; void b.offsetWidth; b.className = "banner " + lv;
+  b.innerHTML = `${L.banner}<span class="small" style="font-weight:500;margin-left:auto">score ${fr(it.score, 1)} · seuil ${fr(S.thr, 1)}</span>`;
+  $("#dReco").innerHTML = ["vert", "orange", "rouge"].map(k => `<div class="lv ${k} ${k === lv ? "on" : ""}"><b>${LEVELS[k].ic} ${LEVELS[k].t}</b>${k === lv ? LEVELS[k].a : ""}</div>`).join("")
+    + `<div class="who">👤 <b>La décision finale appartient au bénévole.</b> Rouge = score au-dessus de ${fr(RED, 0)}, plus haut que tous les jouets sains de calibration.</div>`;
+  const cv = $("#dZone");
+  heatTip(cv, () => items[S.sel]);
+  scanHeat(cv, it, {map: true, opacity: .7, scale: "rel", top: true, annot: S.reveal});
+}
+function setView(v) {
+  S.view = v;
+  $$("#viewSeg button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  $("#viewDiag").hidden = v !== "diag"; $("#viewPhases").hidden = v !== "phases";
+  if (v === "phases") renderPhase(); else { stopPlay(); renderDiag(items[S.sel]); }
+}
+$$("#viewSeg button").forEach(b => b.onclick = () => setView(b.dataset.v));
+$("#toPhases").onclick = () => { setView("phases"); };
+
+function drawGauge(it) {
+  const W = 1000, H = 64, x = s => 20 + (sl(s) - DOM.lo) / (DOM.hi - DOM.lo) * (W - 40);
+  const s = svgRoot(W, H);
+  el("rect", {x: x(S.thr), y: 18, width: Math.max(0, W - 20 - x(S.thr)), height: 14, rx: 7, fill: C.defectSoft}, s);
+  el("rect", {x: 20, y: 18, width: x(S.thr) - 20, height: 14, rx: 7, fill: C.healthySoft}, s);
+  D.calibration.forEach(c => el("circle", {cx: x(c), cy: 25, r: 3.5, fill: C.healthy, opacity: .8}, s));
+  el("line", {x1: x(S.thr), x2: x(S.thr), y1: 10, y2: 40, stroke: C.ink, "stroke-width": 2, "stroke-dasharray": "4 3"}, s);
+  text(s, x(S.thr) + 5, 12, `seuil ${fr(S.thr, 1)}`, {fill: C.ink, "font-weight": 600});
+  text(s, 22, 12, "← proche du sain", {});
+  text(s, W - 22, 12, "anormal →", {"text-anchor": "end"});
+  const g = el("g", {transform: `translate(${x(it.score)},25)`}, s);
+  el("path", {d: "M0,-12 L12,0 L0,12 L-12,0 Z", fill: it.score > S.thr ? C.alert : C.healthy, stroke: "#fff", "stroke-width": 2.5}, g);
+  text(s, Math.min(Math.max(x(it.score), 60), W - 60), 58, `cette photo : ${fr(it.score, 1)}`, {"text-anchor": "middle", fill: C.ink, "font-weight": 700});
+  $("#gauge").replaceChildren(s);
+}
+
+const fig = (src, cap, cls = "fig160") => `<figure class="${cls}"><img src="${src}" alt="${cap}"><figcaption>${cap}</figcaption></figure>`;
+const arrow = '<span class="arrow">→</span>';
+function comparator(it) {
+  return `<figure><div class="cmp" id="cmp"><img src="${it.img.ref}" alt="Jouet sain le plus proche"><img class="top" src="${it.img.aligned}" alt="Ce jouet aligné"><div class="bar"><span>⇆</span></div><b class="tag l">ce jouet</b><b class="tag r">jouet sain</b></div>
+    <figcaption style="max-width:280px"><b>Glisse la souris</b> : ce jouet aligné (${it.align}${it.inliers ? ", " + it.inliers + " appariements" : ""}) ↔ le jouet sain le plus proche</figcaption></figure>`;
+}
+function wireComparator() {
+  const c = $("#cmp"); if (!c) return;
+  const set = v => c.style.setProperty("--pos", Math.max(0, Math.min(100, v)) + "%");
+  let user = false;
+  c.onpointermove = e => { user = true; const r = c.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); };
+  c.onpointerdown = c.onpointermove;
+  const t0 = performance.now();
+  const step = now => { if (user || !c.isConnected) return; const p = Math.min(1, (now - t0) / 1800); set(50 + 45 * Math.sin(p * Math.PI * 2) * (1 - p)); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function renderPhase() {
+  const it = items[S.sel], p = S.phase, box = $("#phase");
+  $$(".step").forEach(b => { const n = +b.dataset.p; b.classList.toggle("on", n === p); b.classList.toggle("done", n < p); });
+  if (p === 1) {
+    box.innerHTML = `<div class="flow">${fig(it.img.photo, "Photo d'origine · jouet détecté (cadre bleu)", "fig200")}${arrow}${fig(it.img.crop, "Recadrage automatique 160×160")}${arrow}${fig(it.img.gray, "Niveaux de gris + filtre médian 3×3")}${arrow}${comparator(it)}</div>
+      <div class="explain"><b>Sujet :</b> alignement spatial et réduction du bruit par filtre médian. <b>Nous :</b> le jouet est retrouvé par sa couleur et recadré ; le filtre médian 3×3 enlève le bruit sans flouter les contours ; les points ORB de la photo sont appariés à ceux de la photo saine la plus proche, et RANSAC estime la rotation, l'échelle et le décalage qui les superposent.</div>`;
+    wireComparator();
+  } else if (p === 2) {
+    box.innerHTML = `<div class="flow">${fig(it.img.orb, `ORB : ${it.norb} points d'intérêt`)}${fig(it.img.sift, `SIFT : ${it.nsift} points d'intérêt`)}${arrow}${fig(it.img.grid, "SIFT dense : 64 cases × 128 = 8&nbsp;192 valeurs")}
+      <div style="max-width:330px;margin-left:10px">
+        <div class="tile" style="margin-bottom:8px"><div class="v">8&nbsp;192</div><div class="l">valeurs SIFT dense : la forme de chaque partie du jouet, case par case → <b>entrée du détecteur</b></div></div>
+        <div class="tile"><div class="v">656</div><div class="l">valeurs d'histogrammes d'intensité, saturation, teinte et gradient sur 16 zones → <b>point de vue</b></div></div>
+      </div></div>
+      <div class="explain"><b>Sujet :</b> descripteurs locaux ORB / SIFT ou histogrammes d'intensité sur des zones. <b>Nous :</b> les quatre familles ont été comparées (onglet Méthode). Le SIFT calculé au centre de chaque case d'une grille 8×8 garde <b>où</b> se trouve chaque pièce : une roue absente change les cases de la roue, pas la couleur globale.</div>`;
+  } else if (p === 3) {
+    box.innerHTML = `<div class="vps">${D.viewpoints.map((v, k) => `<div class="vp ${k === it.vp ? "on" : ""}"><img src="${v.img}" alt="Point de vue ${k + 1}">${k === it.vp ? "➜ " : ""}Vue ${k + 1} · ${v.n} photos</div>`).join("")}</div>
+      <div class="chart" id="calib" style="margin-top:12px"></div>
+      <div class="explain"><b>Sujet :</b> One-Class SVM ou Isolation Forest appris sur des données saines. <b>Nous :</b> ${D.summary.dataset.entrainement_sain} photos saines, <b>aucun défaut</b>. Elles sont regroupées en ${D.viewpoints.length} points de vue (KMeans) et chaque point de vue a son propre One-Class SVM. Cette photo est confiée à l'expert <b>n°${it.vp + 1}</b>, qui mesure son écart à « ses » jouets sains, en écarts-types.</div>`;
+    drawCalib(it);
+  } else {
+    box.innerHTML = `<div class="p4"><canvas id="heat" class="heat" width="440" height="440" aria-label="Carte des zones suspectes"></canvas>
+      <div class="ctrl">
+        <div class="verdict ${it.score > S.thr ? "alert" : "ok"}" style="min-width:0">${it.score > S.thr ? "<b>⚠ Anomalie détectée</b>Vérifier la zone n°1 encadrée en blanc." : "<b>✓ Aucune anomalie détectée</b>Contrôle humain conseillé malgré tout."}</div>
+        <label><input type="checkbox" id="cMap" ${S.showMap ? "checked" : ""}> Carte des écarts</label>
+        <div style="padding-left:24px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px">Échelle <span class="seg" id="cScale"><button data-s="rel" class="${S.scale === "rel" ? "on" : ""}">relative à la photo</button><button data-s="abs" class="${S.scale === "abs" ? "on" : ""}">absolue (σ)</button></span></div>
+        <div style="padding-left:24px;display:flex;gap:8px;align-items:center;font-size:12px" class="muted"><span id="scaleLo"></span><span style="display:inline-block;width:150px;height:10px;border-radius:5px;background:linear-gradient(90deg,rgba(255,200,61,0),#ffc83d,#f47230,#d62846)"></span><span id="scaleHi"></span></div>
+        <label style="padding-left:24px;font-size:13px">Opacité <input type="range" id="cOp" min="0" max="1" step="0.05" value="${S.opacity}" style="width:160px"></label>
+        <label><input type="checkbox" id="cTop" ${S.showTop ? "checked" : ""}> Zones n°1 à 3 (cadres blancs)</label>
+        <label><input type="checkbox" id="cAnn" ${S.showAnnot ? "checked" : ""} ${S.reveal && it.boxes.length ? "" : "disabled"}> Défaut annoté (pointillés roses) ${S.reveal ? "" : "<span class='small muted'>— révéler d'abord</span>"}</label>
+        <button class="btn" id="rescan" style="align-self:flex-start">⟳ Relancer l'analyse</button>
+        <div class="small muted">Survole la carte : chaque case affiche son écart au sain (en écarts-types). La couleur montre <b>où regarder</b> ; c'est le score, pas la couleur, qui décide de l'alerte.</div>
+        <div class="explain" style="margin-top:4px"><b>Sujet :</b> reconnaître tout écart majeur à la normale. <b>Nous :</b> score &gt; seuil ⇒ anomalie. Pour localiser, chaque case est comparée à la même case des 3 photos saines alignées les plus proches ; la recherche se limite au jouet (bords exclus).</div>
+      </div></div>`;
+    $("#cMap").onchange = e => { S.showMap = e.target.checked; drawHeat(); };
+    $("#cOp").oninput = e => { S.opacity = +e.target.value; drawHeat(); };
+    $$("#cScale button").forEach(b => b.onclick = () => { S.scale = b.dataset.s; $$("#cScale button").forEach(x => x.classList.toggle("on", x === b)); drawHeat(); });
+    $("#cTop").onchange = e => { S.showTop = e.target.checked; drawHeat(); };
+    $("#cAnn").onchange = e => { S.showAnnot = e.target.checked; drawHeat(); };
+    $("#rescan").onclick = () => drawHeat(true);
+    heatTip($("#heat"), () => items[S.sel]);
+    drawHeat(true);
+  }
+}
+function drawHeat(scan) {
+  const cv = $("#heat"); if (!cv) return;
+  $("#scaleLo").textContent = S.scale === "abs" ? "0 σ" : "écart le + faible";
+  $("#scaleHi").textContent = S.scale === "abs" ? "≥ 3 σ" : "le + fort";
+  const o = {map: S.showMap, opacity: S.opacity, scale: S.scale, top: S.showTop, annot: S.showAnnot && S.reveal};
+  if (scan) scanHeat(cv, items[S.sel], o); else { scanTok++; paintHeat(cv, items[S.sel], o); }
+}
+
+function drawCalib(it) {
+  const W = 1000, H = 110, x = s => 30 + (sl(s) - DOM.lo) / (DOM.hi - DOM.lo) * (W - 60);
+  const s = svgRoot(W, H);
+  text(s, 30, 14, "Les jouets sains de calibration (jamais vus à l'entraînement) et cette photo", {fill: C.ink, "font-weight": 700, "font-size": 13});
+  el("line", {x1: 30, x2: W - 30, y1: 60, y2: 60, stroke: C.line, "stroke-width": 2}, s);
+  [-2, 0, 5, 20, 100, 400].forEach(v => { if (sl(v) > DOM.lo && sl(v) < DOM.hi) { el("line", {x1: x(v), x2: x(v), y1: 56, y2: 64, stroke: C.gray}, s); text(s, x(v), 80, fr(v, 0), {"text-anchor": "middle"}); } });
+  D.calibration.forEach(c => { const d = el("circle", {cx: x(c), cy: 46, r: 7, fill: C.healthy, stroke: "#fff", "stroke-width": 2}, s);
+    d.onmousemove = e => showTip(e, `Jouet sain · score ${fr(c, 1)}`); d.onmouseleave = hideTip; });
+  el("line", {x1: x(S.thr), x2: x(S.thr), y1: 26, y2: 70, stroke: C.ink, "stroke-width": 2, "stroke-dasharray": "4 3"}, s);
+  text(s, x(S.thr) + 6, 32, `seuil (${Math.round(D.quantile * 100)} % des sains en dessous)`, {fill: C.ink});
+  const g = el("g", {transform: `translate(${x(it.score)},46)`}, s);
+  el("path", {d: "M0,-12 L12,0 L0,12 L-12,0 Z", fill: it.score > S.thr ? C.alert : C.healthy, stroke: "#fff", "stroke-width": 2.5}, g);
+  text(s, x(it.score), 100, `cette photo : ${fr(it.score, 1)}`, {"text-anchor": "middle", fill: C.ink, "font-weight": 700});
+  $("#calib").replaceChildren(s);
+}
+
+function setPhase(p) { S.phase = Math.max(1, Math.min(4, p)); if (S.view !== "phases") setView("phases"); else renderPhase(); }
+$$(".step").forEach(b => b.onclick = () => { stopPlay(); setPhase(+b.dataset.p); });
+function stopPlay() { if (S.timer) { clearInterval(S.timer); S.timer = null; $("#play").textContent = "▶ Lecture auto"; } }
+function togglePlay() {
+  if (S.timer) return stopPlay();
+  if (S.view !== "phases") setView("phases");
+  setPhase(1); $("#play").textContent = "⏸ Pause";
+  S.timer = setInterval(() => { if (S.phase >= 4) return stopPlay(); setPhase(S.phase + 1); }, 2800);
+}
+$("#play").onclick = togglePlay;
+function toggleReveal() { S.reveal = !S.reveal; S.showAnnot = S.reveal; renderItem(); }
+$$(".revealBtn").forEach(b => b.onclick = toggleReveal);
+
+// ================================================================== 2. DÉFI JURY
+const G = {deck: [], k: 0, human: 0, ai: 0, answered: null, log: []};
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function newGame() {
+  const h = shuffle(items.filter(i => !i.label).map(i => i.id)).slice(0, 5);
+  const d = shuffle(items.filter(i => i.label).map(i => i.id)).slice(0, 5);
+  Object.assign(G, {deck: shuffle(h.concat(d)), k: 0, human: 0, ai: 0, answered: null, log: []});
+  renderDefi();
+}
+function answer(guess) {
+  if (G.answered !== null || G.k >= G.deck.length) return;
+  const it = items[G.deck[G.k]], ai = it.score > D.threshold ? 1 : 0;
+  G.answered = guess; G.human += guess === it.label; G.ai += ai === it.label;
+  G.log.push({id: it.id, h: guess === it.label, a: ai === it.label});
+  renderDefi();
+}
+function nextDefi() { if (G.answered === null) return; G.k++; G.answered = null; renderDefi(); }
+function renderDefi() {
+  $("#ptsH").textContent = G.human; $("#ptsA").textContent = G.ai;
+  $("#defiDots").innerHTML = G.deck.map((id, k) => `<span class="pd ${k < G.log.length ? "done" : ""} ${k === G.k && k >= G.log.length ? "cur" : ""}"></span>`).join("");
+  const box = $("#defiMain");
+  if (G.k >= G.deck.length) {
+    const msg = G.human > G.ai ? "<b>Le jury bat l'IA !</b> Sur une photo nette, l'œil humain reste excellent. TOYSITIVE sert à trier vite des centaines de dons et à montrer où regarder : la décision reste humaine."
+      : G.human === G.ai ? "<b>Égalité !</b> L'IA fait jeu égal avec le jury sans avoir jamais vu un seul défaut : elle a seulement appris à quoi ressemble un jouet sain."
+      : "<b>L'IA gagne cette manche.</b> Elle n'a pourtant jamais vu un seul défaut : elle a seulement appris à quoi ressemble un jouet sain. La décision finale reste humaine.";
+    box.innerHTML = `<div class="final"><div class="eyebrow">Score final</div>
+      <div class="finalscore"><div><div class="who">Jury</div><div class="pts">${G.human}<small>/${G.deck.length}</small></div></div><div class="vs">vs</div><div><div class="who">IA</div><div class="pts">${G.ai}<small>/${G.deck.length}</small></div></div></div>
+      <p class="finalmsg">${msg}</p>
+      <div class="recap">${G.log.map(l => { const it = items[l.id]; return `<div class="rc"><img src="${it.img.crop}" alt="${it.name}"><b style="color:${it.label ? C.alert : C.healthy}">${it.label ? "Défaut" : "Sain"}</b><br>Jury ${l.h ? "✓" : "✗"} · IA ${l.a ? "✓" : "✗"}</div>`; }).join("")}</div>
+      <button class="btn primary" id="defiAgain">↻ Rejouer avec 10 nouvelles photos</button></div>`;
+    $("#defiAgain").onclick = newGame;
+    return;
+  }
+  const it = items[G.deck[G.k]];
+  if (G.answered === null) {
+    box.innerHTML = `<div class="defi-grid"><canvas id="defiCv" class="heat" width="400" height="400" aria-label="Jouet à juger"></canvas><div>
+      <div class="eyebrow">Photo ${G.k + 1} / ${G.deck.length}</div>
+      <h2 style="margin:6px 0 4px;font-size:28px">Ce jouet peut-il être redistribué ?</h2>
+      <p class="muted">Regardez bien : roues, pare-brise, pare-chocs avant et arrière…</p>
+      <div class="choice"><button class="bigbtn ok" id="ansS">✓ Sain<small>on le donne · touche S</small></button><button class="bigbtn ko" id="ansD">⚠ Défaut<small>à réparer · touche D</small></button></div>
+    </div></div>`;
+    scanTok++; paintHeat($("#defiCv"), it, {map: false});
+    $("#ansS").onclick = () => answer(0); $("#ansD").onclick = () => answer(1);
+  } else {
+    const ai = it.score > D.threshold ? 1 : 0, lab = v => v ? "⚠ Défaut" : "✓ Sain";
+    const mark = ok => ok ? '<span class="good">✓ juste</span>' : '<span class="bad">✗ faux</span>';
+    box.innerHTML = `<div class="defi-grid"><canvas id="defiCv" class="heat" width="400" height="400" aria-label="Analyse de l'IA"></canvas><div>
+      <div class="eyebrow">Photo ${G.k + 1} / ${G.deck.length}</div>
+      <div class="res"><div class="who">Jury</div><div class="ans">${lab(G.answered)}</div>${mark(G.answered === it.label)}</div>
+      <div class="res"><div class="who">IA</div><div class="ans">${lab(ai)}<span class="pill ${levelAt(it.score, D.threshold)}">${LEVELS[levelAt(it.score, D.threshold)].ic} ${LEVELS[levelAt(it.score, D.threshold)].t}</span> <span class="small muted" style="font-weight:400">score ${fr(it.score, 1)} ${ai ? "&gt;" : "≤"} seuil ${fr(D.threshold, 1)}</span></div>${mark(ai === it.label)}</div>
+      <div class="res truth"><div class="who">Vérité</div><div class="ans">${it.defect}</div><span></span></div>
+      <p class="small muted">${it.label ? "Pointillés roses : le défaut annoté. Cadre blanc n°1 : la zone désignée par l'IA." : "Jouet sain : la carte montre seulement les petites différences avec les jouets sains de référence."}</p>
+      <button class="btn primary" id="defiNext">${G.k + 1 < G.deck.length ? "Photo suivante →" : "Voir le score final →"}</button>
+    </div></div>`;
+    const cv = $("#defiCv");
+    heatTip(cv, () => it);
+    scanHeat(cv, it, {map: true, opacity: .7, scale: "rel", top: true, annot: true});
+    $("#defiNext").onclick = nextDefi;
+  }
+}
+$("#defiNew").onclick = newGame;
+
+// ------------------------------------------------------------------ clavier
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" && e.target.type !== "checkbox") return;
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "0") { setTab("home"); return; }
+  if (/^[1-6]$/.test(e.key)) { setTab(TABS[+e.key - 1]); return; }
+  const k = e.key.toLowerCase();
+  if (S.tab === "defi") {
+    if (k === "s") answer(0);
+    else if (k === "d") answer(1);
+    else if (e.key === "Enter" || e.key === "ArrowRight") { G.k >= G.deck.length ? newGame() : nextDefi(); e.preventDefault(); }
+    return;
+  }
+  if (S.tab !== "live") return;
+  if (e.key === "ArrowRight") { stopPlay(); setPhase(S.phase + 1); e.preventDefault(); }
+  else if (e.key === "ArrowLeft") { stopPlay(); setPhase(S.phase - 1); e.preventDefault(); }
+  else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    const n = S.list.indexOf(S.sel) + (e.key === "ArrowDown" ? 1 : -1);
+    if (n >= 0 && n < S.list.length) { select(S.list[n]); $$(".thumb")[n].scrollIntoView({block: "nearest"}); }
+    e.preventDefault();
+  }
+  else if (e.key === " ") { togglePlay(); e.preventDefault(); }
+  else if (k === "r") toggleReveal();
+  else if (k === "v") setView(S.view === "diag" ? "phases" : "diag");
+});
+
+// ================================================================== 3. SEUIL
+const toRange = s => Math.round((sl(s) - DOM.lo) / (DOM.hi - DOM.lo) * 1000);
+const fromRange = v => isl(DOM.lo + v / 1000 * (DOM.hi - DOM.lo));
+$("#thrRange").oninput = e => { S.thr = fromRange(+e.target.value); drawThreshold(); buildThumbs(false); };
+$("#thrReset").onclick = () => { S.thr = D.threshold; drawThreshold(); buildThumbs(false); };
+$("#qtxt").textContent = Math.round(D.quantile * 100) + " %";
+
+function confusion(thr) {
+  let tp = 0, fn = 0, fp = 0, tn = 0;
+  items.forEach(i => { const a = i.score > thr; if (i.label) a ? tp++ : fn++; else a ? fp++ : tn++; });
+  return {tp, fn, fp, tn};
+}
+function bar(label, v, val, color) {
+  const w = Math.max(0, v * 100);
+  return `<div class="b"><div>${label}</div><div class="track"><div class="fill" data-w="${w}%" style="width:${w}%;background:${color}"></div></div><div class="val">${val}</div></div>`;
+}
+function drawThreshold() {
+  $("#thrRange").value = toRange(S.thr);
+  $("#thrVal").textContent = fr(S.thr, 2);
+  const official = Math.abs(S.thr - D.threshold) < 1e-6;
+  $("#thrBadge").textContent = official ? "seuil officiel" : "seuil modifié";
+  $("#thrBadge").className = "badge" + (official ? "" : " mod");
+  const W = 1000, H = 190, x = s => 40 + (sl(s) - DOM.lo) / (DOM.hi - DOM.lo) * (W - 70);
+  const s = svgRoot(W, H), rows = [{lab: "Jouets sains", y: 55, c: C.healthy, l: 0}, {lab: "Avec défaut", y: 125, c: C.defect, l: 1}];
+  el("rect", {x: x(S.thr), y: 20, width: W - 30 - x(S.thr), height: 140, rx: 8, fill: "#fff3ec"}, s);
+  if (RED > S.thr) { el("rect", {x: x(RED), y: 20, width: Math.max(0, W - 30 - x(RED)), height: 140, rx: 8, fill: "#fde4e4"}, s);
+    text(s, W - 34, 34, "🔴 mettre de côté", {"text-anchor": "end", fill: "#8f1d1d", "font-weight": 700}); }
+  text(s, x(S.thr) + 18, 34, "🟠 à vérifier / réparer", {fill: C.alert, "font-weight": 700});
+  rows.forEach(r => {
+    text(s, 40, r.y - 22, r.lab, {fill: C.ink, "font-weight": 700, "font-size": 13});
+    const placed = [];
+    items.filter(i => i.label === r.l).sort((a, b) => a.score - b.score).forEach(i => {
+      const cx = x(i.score); let dy = 0;
+      while (placed.some(p => Math.abs(p.x - cx) < 11 && Math.abs(p.dy - dy) < 11)) dy = dy <= 0 ? -dy + 11 : -dy;
+      placed.push({x: cx, dy});
+      const d = el("circle", {cx, cy: r.y + dy * .9, r: 5.5, fill: r.c, stroke: "#fff", "stroke-width": 1.5, style: "cursor:pointer"}, s);
+      d.onmousemove = e => showTip(e, `<b>${i.defect}</b> · ${i.name}<br>score ${fr(i.score, 1)} · ${i.score > S.thr ? "alerte" : "pas d'alerte"}<br><i>clic : ouvrir l'inspection</i>`);
+      d.onmouseleave = hideTip;
+      d.onclick = () => { hideTip(); setFilter("Tous", false); select(i.id); setTab("live"); };
+    });
+  });
+  [-2, 0, 2, 5, 10, 20, 50, 100, 200, 400].forEach(v => { if (sl(v) > DOM.lo && sl(v) < DOM.hi) { el("line", {x1: x(v), x2: x(v), y1: 160, y2: 166, stroke: C.gray}, s); text(s, x(v), 180, fr(v, 0), {"text-anchor": "middle"}); } });
+  el("line", {x1: 40, x2: W - 30, y1: 160, y2: 160, stroke: C.line}, s);
+  const hl = el("g", {style: "cursor:ew-resize"}, s);
+  el("rect", {x: x(S.thr) - 12, y: 8, width: 24, height: 156, fill: "transparent"}, hl);
+  el("line", {x1: x(S.thr), x2: x(S.thr), y1: 14, y2: 162, stroke: C.primary, "stroke-width": 3}, hl);
+  el("rect", {x: x(S.thr) - 9, y: 6, width: 18, height: 22, rx: 6, fill: C.primary}, hl);
+  text(hl, x(S.thr), 21, "⇆", {"text-anchor": "middle", fill: "#fff", "font-size": 12});
+  let drag = false;
+  hl.onpointerdown = e => { drag = true; e.preventDefault(); };
+  s.onpointermove = e => { if (!drag) return; const r = s.getBoundingClientRect(); const vx = (e.clientX - r.left) / r.width * W; S.thr = isl(DOM.lo + (vx - 40) / (W - 70) * (DOM.hi - DOM.lo)); drawThreshold(); };
+  window.onpointerup = () => { if (drag) { drag = false; buildThumbs(false); } };
+  $("#strip").replaceChildren(s);
+
+  const m = confusion(S.thr), P = m.tp + m.fn, N = m.fp + m.tn, rec = m.tp / P, fpr = m.fp / N;
+  $("#thrTiles").innerHTML = `<div class="tile"><div class="v">${m.tp}/${P}</div><div class="l">défauts détectés (${pct(rec)})</div></div>
+    <div class="tile"><div class="v">${m.fp}/${N}</div><div class="l">fausses alertes (${pct(fpr)})</div></div>
+    <div class="tile"><div class="v">${pct((rec + 1 - fpr) / 2)}</div><div class="l">exactitude équilibrée</div></div>`;
+  const cell = (v, good) => `<div class="c" style="background:${good ? C.primarySoft : C.defectSoft};color:${good ? C.dark : "#7a2a07"}">${v}</div>`;
+  $("#cm").innerHTML = `<div class="h"></div><div class="h">pas d'alerte</div><div class="h">alerte</div>
+    <div class="h" style="text-align:right">sain</div>${cell(m.tn + " ✓", true)}${cell(m.fp + " ✗", false)}
+    <div class="h" style="text-align:right">défaut</div>${cell(m.fn + " ✗", false)}${cell(m.tp + " ✓", true)}`;
+  $("#thrNote").innerHTML = official
+    ? `Calcul direct sur les 75 photos. Le seuil officiel a été fixé avec les 15 photos saines : l'estimation sans biais des fausses alertes (leave-one-out) est <b>${D.summary.final.FP}/${D.summary.final.FP + D.summary.final.TN}</b> (onglet Résultats).`
+    : "Seuil modifié à la main : à gauche plus de défauts rattrapés mais plus de fausses alertes, à droite l'inverse. C'est un compromis, pas une vérité.";
+  drawROC(rec, fpr);
+  const per = TYPES.slice(1).map(t => { const g = items.filter(i => i.defect === t); return [t, g.filter(i => i.score > S.thr).length, g.length]; });
+  const h = items.filter(i => !i.label), hf = h.filter(i => i.score > S.thr).length;
+  $("#perType").innerHTML = per.map(([t, a, n]) => bar(t, a / n, `${a}/${n}`, C.defect)).join("") + bar("Jouets sains (fausses alertes)", hf / h.length, `${hf}/${h.length}`, C.healthy);
+}
+function drawROC(rec, fpr) {
+  const W = 420, H = 330, P = 46, x = v => P + v * (W - P - 14), y = v => H - 38 - v * (H - 38 - 12);
+  const s = svgRoot(W, H);
+  [0, .25, .5, .75, 1].forEach(v => { el("line", {x1: x(v), x2: x(v), y1: y(0), y2: y(1), stroke: C.line}, s); el("line", {x1: x(0), x2: x(1), y1: y(v), y2: y(v), stroke: C.line}, s);
+    text(s, x(v), y(0) + 16, pct(v), {"text-anchor": "middle", "font-size": 11}); text(s, x(0) - 6, y(v) + 4, pct(v), {"text-anchor": "end", "font-size": 11}); });
+  el("line", {x1: x(0), y1: y(0), x2: x(1), y2: y(1), stroke: C.gray, "stroke-dasharray": "3 4"}, s);
+  text(s, x(.62), y(.55), "hasard", {"font-size": 11});
+  const th = [1e9, ...[...new Set(items.map(i => i.score))].sort((a, b) => b - a).map(t => t - 1e-9), -1e9];
+  let d = "", area = `M${x(0)},${y(0)}`;
+  th.forEach((t, k) => { const m = confusion(t), px = x(m.fp / (m.fp + m.tn)), py = y(m.tp / (m.tp + m.fn)); d += (k ? "L" : "M") + px + "," + py; area += "L" + px + "," + py; });
+  el("path", {d: area + `L${x(1)},${y(0)}Z`, fill: C.primary, opacity: .08}, s);
+  el("path", {d, fill: "none", stroke: C.primary, "stroke-width": 2.5}, s);
+  text(s, x(.5), y(0) + 32, "taux de fausses alertes (jouets sains)", {"text-anchor": "middle", fill: C.ink});
+  text(s, 12, y(.5), "défauts détectés", {"text-anchor": "middle", fill: C.ink, transform: `rotate(-90 12 ${y(.5)})`});
+  el("circle", {cx: x(fpr), cy: y(rec), r: 14, fill: C.accent, opacity: .45}, s);
+  el("circle", {cx: x(fpr), cy: y(rec), r: 8, fill: C.alert, stroke: "#fff", "stroke-width": 3}, s);
+  text(s, x(fpr) + 15, y(rec) + 18, "seuil actuel", {fill: C.ink, "font-weight": 700});
+  text(s, x(1) - 4, y(0) - 10, `AUROC ${fr(D.summary.final.auroc)}`, {"text-anchor": "end", fill: C.dark, "font-weight": 800, "font-size": 15});
+  $("#roc").replaceChildren(s);
+}
+
+// ================================================================== 4. MÉTHODE
+$("#phasecards").innerHTML = [
+  ["PHASE 1", "Prétraitement", "Recadrage automatique du jouet, filtre médian 3×3, alignement spatial ORB + RANSAC (repli ECC) sur la photo saine la plus proche."],
+  ["PHASE 2", "Caractéristiques", "Histogrammes d'intensité par zones, descripteurs locaux ORB et SIFT (sacs de mots visuels) et SIFT dense sur une grille 8×8."],
+  ["PHASE 3", "Apprentissage", `One-Class SVM et Isolation Forest (scikit-learn), appris sur ${D.summary.dataset.entrainement_sain} photos saines. Un expert par point de vue (KMeans).`],
+  ["PHASE 4", "Reconnaissance", "Score = écart au sain en écarts-types. Seuil fixé sur des photos saines jamais vues. Carte des zones suspectes."]
+].map(([n, t, p]) => `<div class="card"><div class="n">${n}</div><b>${t}</b><p>${p}</p></div>`).join("");
+
+const ds = D.summary.dataset;
+$("#bias").innerHTML = `<div class="biasrow"><div class="biaslabel"><div class="big" style="color:${C.alert}">${pct(ds.part_pivotee_entrainement)}</div>des photos saines d'<b>entraînement</b> pivotées (coins noirs)</div>${D.bias.rotated.map(s => `<img src="${s}" alt="Photo d'entraînement pivotée">`).join("")}</div>
+  <div class="biasrow" style="margin-top:10px"><div class="biaslabel"><div class="big" style="color:${C.primary}">${pct(ds.part_pivotee_evaluation)}</div>des photos d'<b>évaluation</b> pivotées</div>${D.bias.straight.map(s => `<img src="${s}" alt="Photo d'évaluation droite">`).join("")}</div>
+  <div class="explain">L'augmentation Roboflow (rotation ±15°) ne touche que l'entraînement : un modèle « sain » apprendrait aussi l'inclinaison. Conséquences : le seuil est fixé sur des photos saines <b>jamais vues</b>, et l'alignement ORB + RANSAC redresse chaque photo avant la carte des zones.</div>`;
+
+let ALGO = "One-Class SVM", FAM = "SIFT dense (grille 8×8)";
+$$("#algoSeg button").forEach(b => b.onclick = () => { ALGO = b.dataset.a; $$("#algoSeg button").forEach(x => x.classList.toggle("on", x === b)); drawBench(); });
+$$("#famSeg button").forEach(b => b.onclick = () => { FAM = b.dataset.f; $$("#famSeg button").forEach(x => x.classList.toggle("on", x === b)); drawK(); });
+function drawBench() {
+  const rows = D.benchmark.filter(r => r.algorithme === ALGO && r.famille !== "Version 3");
+  const fams = [...new Set(rows.map(r => r.famille))];
+  const v3 = D.benchmark.find(r => r.algorithme === ALGO && r.famille === "Version 3").auroc;
+  const W = 640, H = 64 * fams.length + 50, L = 190, x = v => L + (v - 0.35) / 0.65 * (W - L - 20);
+  const s = svgRoot(W, H);
+  [0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1].forEach(v => { el("line", {x1: x(v), x2: x(v), y1: 6, y2: H - 30, stroke: C.line}, s); text(s, x(v), H - 14, fr(v, 1), {"text-anchor": "middle", "font-size": 11}); });
+  el("line", {x1: x(.5), x2: x(.5), y1: 6, y2: H - 30, stroke: C.gray, "stroke-dasharray": "2 4", "stroke-width": 1.5}, s);
+  el("line", {x1: x(v3), x2: x(v3), y1: 6, y2: H - 30, stroke: C.ink, "stroke-dasharray": "5 3", "stroke-width": 1.5}, s);
+  text(s, x(v3) + 4, H - 34, `version 3 : ${fr(v3)}`, {fill: C.ink, "font-size": 11});
+  fams.forEach((f, k) => {
+    const y0 = 10 + k * 64;
+    text(s, L - 10, y0 + 30, f.replace(" (grille 8×8)", " 8×8").replace(" · sac de mots visuels", " · sac de mots"), {"text-anchor": "end", fill: C.ink, "font-size": 13});
+    [["Un seul", C.gray, 0], ["Experts", C.primary, 26]].forEach(([mk, col, off]) => {
+      const r = rows.find(z => z.famille === f && z.mode.startsWith(mk));
+      const b = el("rect", {x: x(.35), y: y0 + off, width: Math.max(2, x(r.auroc) - x(.35)), height: 22, rx: 5, fill: col}, s);
+      el("line", {x1: x(r.ic95_bas), x2: x(r.ic95_haut), y1: y0 + off + 11, y2: y0 + off + 11, stroke: C.ink, "stroke-opacity": .35}, s);
+      text(s, x(r.auroc) - 6, y0 + off + 15.5, fr(r.auroc), {"text-anchor": "end", fill: "#fff", "font-weight": 700});
+      b.onmousemove = e => showTip(e, `<b>${f}</b><br>${r.mode} · ${ALGO}<br>AUROC ${fr(r.auroc)} (IC 95 % ${fr(r.ic95_bas)}–${fr(r.ic95_haut)})`);
+      b.onmouseleave = hideTip;
+    });
+  });
+  $("#bench").replaceChildren(s);
+}
+function drawK() {
+  const rows = D.kcurve.filter(r => r.famille === FAM);
+  const W = 640, H = 300, L = 46, x = k => L + (k - 1) / 7 * (W - L - 110), y = v => 260 - (v - 0.4) / 0.55 * 240;
+  const s = svgRoot(W, H), K = +$("#kRange").value;
+  [0.4, 0.5, 0.6, 0.7, 0.8, 0.9].forEach(v => { el("line", {x1: L, x2: x(8), y1: y(v), y2: y(v), stroke: C.line}, s); text(s, L - 6, y(v) + 4, fr(v, 1), {"text-anchor": "end", "font-size": 11}); });
+  for (let k = 1; k <= 8; k++) text(s, x(k), 280, k, {"text-anchor": "middle", "font-size": 11});
+  text(s, x(4.5), 298, "nombre de points de vue (1 = un seul modèle)", {"text-anchor": "middle", fill: C.ink, "font-size": 12});
+  el("line", {x1: x(K), x2: x(K), y1: y(0.92), y2: y(0.4), stroke: C.accent, "stroke-width": 3}, s);
+  el("line", {x1: L, x2: x(8), y1: y(.5), y2: y(.5), stroke: C.gray, "stroke-dasharray": "2 4"}, s);
+  text(s, L + 4, y(.5) - 5, "hasard", {"font-size": 11});
+  [["One-Class SVM", C.primary], ["Isolation Forest", C.gray]].forEach(([a, col]) => {
+    const r = rows.filter(z => z.algorithme === a).sort((p, q) => p.k - q.k);
+    if (a === "One-Class SVM") { let d = ""; r.forEach((z, i) => d += (i ? "L" : "M") + x(z.k) + "," + y(z.ic95_haut)); [...r].reverse().forEach(z => d += "L" + x(z.k) + "," + y(z.ic95_bas)); el("path", {d: d + "Z", fill: C.primary, opacity: .09}, s); }
+    let d = ""; r.forEach((z, i) => d += (i ? "L" : "M") + x(z.k) + "," + y(z.auroc));
+    el("path", {d, fill: "none", stroke: col, "stroke-width": 2.5}, s);
+    r.forEach(z => { const c = el("circle", {cx: x(z.k), cy: y(z.auroc), r: z.k === K ? 9 : 5, fill: col, stroke: "#fff", "stroke-width": 2}, s);
+      c.onmousemove = e => showTip(e, `${a} · k = ${z.k}<br>AUROC ${fr(z.auroc)} (IC ${fr(z.ic95_bas)}–${fr(z.ic95_haut)})`); c.onmouseleave = hideTip; });
+    const last = r[r.length - 1]; text(s, x(8) + 12, y(last.auroc) + 4, a, {fill: C.ink, "font-weight": 650});
+  });
+  $("#kchart").replaceChildren(s);
+  const o = rows.find(z => z.algorithme === "One-Class SVM" && z.k === K), one = rows.find(z => z.algorithme === "One-Class SVM" && z.k === 1);
+  $("#kRead").innerHTML = `<b>k = ${K}</b> : One-Class SVM → AUROC <b>${fr(o.auroc)}</b> (IC 95 % ${fr(o.ic95_bas)}–${fr(o.ic95_haut)}), contre ${fr(one.auroc)} avec un seul modèle. ${K === D.summary.configuration.k ? "<span class='badge'>valeur retenue</span>" : ""}`;
+}
+$("#kRange").oninput = drawK;
+$("#vpsAll").innerHTML = D.viewpoints.map((v, k) => `<div class="vp"><img src="${v.img}" alt="Point de vue ${k + 1}">Vue ${k + 1} · ${v.n} photos saines</div>`).join("");
+
+// ================================================================== 5. RÉSULTATS
+const F = D.summary.final, V3 = D.summary.version3, LOC = D.summary.localisation;
+$("#protocol").innerHTML = `Apprentissage : <b>${ds.entrainement_sain} photos saines</b>, aucun défaut. Évaluation : <b>${ds.evaluation} photos jamais vues</b> (${ds.evaluation_saines} saines, ${ds.evaluation_defauts} avec défaut). Seuil : ${Math.round(D.quantile * 100)}ᵉ percentile des photos saines, sans aucun défaut.`;
+const cu = (v, dec = 0) => `<span data-to="${v}" data-dec="${dec}">${fr(v, dec)}</span>`;
+const kpi = (v, l, sub) => `<div class="card kpi"><div class="big">${v}</div><div style="font-weight:650;margin-top:6px;position:relative">${l}</div><div class="small muted" style="position:relative">${sub}</div></div>`;
+$("#kpis").innerHTML = kpi(cu(F.auroc, 2), "AUROC", `IC 95 % ${fr(F.ic95[0])}–${fr(F.ic95[1])} · version 3 : ${fr(V3.auroc)}`)
+  + kpi(`${cu(F.TP)}/${F.TP + F.FN}`, "défauts détectés", `${pct(F.rappel)} des photos avec défaut`)
+  + kpi(`${cu(F.FP)}/${F.FP + F.TN}`, "fausses alertes", `${pct(F.taux_fausses_alertes)} des jouets sains (leave-one-out)`)
+  + kpi(`${cu(Math.round(LOC.zone_1 * 100))} %`, "zone n°1 sur le défaut", `hasard : ${pct(LOC.hasard_zone_1)} · top 3 : ${pct(LOC.top3)}`);
+$("#locBars").innerHTML = bar("Zone n°1 · modèle", LOC.zone_1, pct(LOC.zone_1), C.primary) + bar("Zone n°1 · hasard", LOC.hasard_zone_1, pct(LOC.hasard_zone_1), C.gray)
+  + bar("Top 3 · modèle", LOC.top3, pct(LOC.top3), C.primary) + bar("Top 3 · hasard", LOC.hasard_top3, pct(LOC.hasard_top3), C.gray);
+$("#offType").innerHTML = D.perDefect.slice().sort((a, b) => (a.type === "Sain") - (b.type === "Sain") || b.taux - a.taux)
+  .map(r => bar(r.type === "Sain" ? "Jouets sains (fausses alertes)" : r.type, r.taux, `${r.alertes}/${r.photos}`, r.type === "Sain" ? C.healthy : C.defect)).join("");
+const maxA = Math.max(...D.ablation.map(r => r.auroc));
+$("#ablation").innerHTML = `<tr><th>Configuration</th><th>AUROC</th><th>IC 95 %</th></tr>` + D.ablation.map((r, k) =>
+  `<tr${k === 0 ? ' style="background:#f3f0ff;font-weight:650"' : ""}><td>${r.configuration}</td><td class="num"><span class="inbar" style="width:${Math.round((r.auroc - 0.4) / (maxA - 0.4) * 160)}px;background:${k === 0 ? C.primary : C.gray}"></span>${fr(r.auroc)}</td><td class="num">${fr(r.ic95_bas)} – ${fr(r.ic95_haut)}</td></tr>`).join("");
+function animateIn(root) {
+  root.querySelectorAll("[data-to]").forEach(e => {
+    const to = +e.dataset.to, dec = +e.dataset.dec, t0 = performance.now();
+    const step = now => { const p = Math.min(1, (now - t0) / 1200); e.textContent = fr(to * (1 - Math.pow(1 - p, 3)), dec); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+    setTimeout(() => { e.textContent = fr(to, dec); }, 1400);   // filet de sécurité : toujours la vraie valeur à la fin
+  });
+  const fills = root.querySelectorAll(".fill[data-w]");
+  fills.forEach(f => { f.style.transition = "none"; f.style.width = "0%"; });
+  void root.offsetWidth;
+  fills.forEach((f, k) => { f.style.transition = ""; f.style.transitionDelay = (k * 0.06) + "s"; f.style.width = f.dataset.w; });
+}
+
+$("#limitsList").innerHTML = [
+  `<b>Petit jeu d'évaluation</b> : ${ds.evaluation_saines} photos saines seulement, d'où des intervalles de confiance larges (AUROC ${fr(F.ic95[0])}–${fr(F.ic95[1])}). Lire les tendances, pas la deuxième décimale.`,
+  "<b>Un seul modèle de jouet</b>, sur fond contrôlé : un autre jouet demande ses propres photos saines.",
+  `<b>Compromis du seuil</b> : ${pct(F.rappel)} des défauts détectés pour ${pct(F.taux_fausses_alertes)} de fausses alertes. Le pare-brise est bien vu, le pare-chocs arrière beaucoup moins.`,
+  "<b>Carte 8×8</b> : elle désigne une région, pas le contour exact de la pièce.",
+  "<b>Outil d'aide</b> : il ne certifie pas la sécurité d'un jouet ; la décision reste humaine."
+].map(t => `<li>${t}</li>`).join("");
+
+
+// ================================================================== ACCUEIL · RECOMMANDATIONS · JUSTIFICATIONS
+$("#homeKpis").innerHTML = kpi(`${ds.entrainement_sain}`, "photos saines apprises", "aucun défaut montré à l'IA")
+  + kpi(`${ds.evaluation}`, "photos jamais vues testées", `${ds.evaluation_saines} saines · ${ds.evaluation_defauts} avec défaut`)
+  + kpi(fr(F.auroc), "AUROC", `0,5 = hasard · version 3 : ${fr(V3.auroc)}`)
+  + kpi(pct(LOC.zone_1), "zone n°1 sur le vrai défaut", `hasard : ${pct(LOC.hasard_zone_1)}`);
+$$("#homeKpis .kpi").forEach(k => k.classList.add("homekpi"));
+
+if (V) {
+  const R = V.recommandation.repartition, row = (lab, r, n) => `<tr><td><b>${lab}</b> (${n})</td><td>${r.vert}</td><td>${r.orange}</td><td>${r.rouge}</td></tr>`;
+  const nS = R.sain.vert + R.sain.orange + R.sain.rouge, nD = R.defaut.vert + R.defaut.orange + R.defaut.rouge;
+  $("#recoTable").innerHTML = `<table class="recotab"><tr><th></th><th>🟢 aucune anomalie visible</th><th>🟠 à vérifier / réparer</th><th>🔴 mettre de côté</th></tr>
+    ${row("Jouets sains", R.sain, nS)}${row("Jouets avec défaut", R.defaut, nD)}</table>
+    <p class="small muted" style="margin-bottom:0">Règle : 🟢 score ≤ seuil (${fr(V.recommandation.seuil_orange, 1)}) · 🟠 entre le seuil et ${fr(RED, 0)} · 🔴 au-dessus de ${fr(RED, 0)}, le score le plus haut observé sur un jouet sain de calibration. Aucun défaut n'a servi à fixer ces limites ; pour les jouets sains, chaque photo est jugée avec des limites calculées sans elle (leave-one-out). La décision finale appartient au bénévole.</p>`;
+
+  const sp = V.splits, ps = V.par_split, sel = V.selection_valid, cmp = V.comparaison_074_077, sep = V.separation, svt = V.seuil_valid_test;
+  const signif = cmp.ic95[0] > 0 || cmp.ic95[1] < 0;
+  const qrows = V.seuils.map(q => `<tr class="${q.quantile === D.quantile ? "hl" : ""}"><td>${Math.round(q.quantile * 100)} %</td><td>${fr(q.seuil, 1)}</td><td>${q.defauts_detectes}/${q.defauts}</td><td>${q.fausses_alertes_loo}/${q.sains}</td></tr>`).join("");
+  const krows = V.k_par_split.map(r => `<tr class="${r.k === D.summary.configuration.k ? "hl" : ""}"><td>${r.k}</td><td>${fr(r.tout)}</td><td>${fr(r.valid)}</td><td>${fr(r.test)}</td></tr>`).join("");
+  const cards = [
+    ["🎚️ Pourquoi ce seuil ?", `<p>Seuil = <b>${Math.round(D.quantile * 100)}ᵉ percentile</b> des scores des photos saines jamais vues. <b>Aucun défaut</b> n'est utilisé pour le fixer.</p>
+      <table><tr><th>% de sains acceptés</th><th>Seuil</th><th>Défauts détectés</th><th>Fausses alertes (LOO)</th></tr>${qrows}</table>
+      <p>C'est un <b>choix d'usage</b>, pas une optimisation : pour un jouet d'enfant, rater un défaut coûte plus cher qu'une vérification en trop. À 90 % ou 95 %, moins de fausses alertes, mais plus de défauts manqués.</p>
+      <span class="verdictline">Contrôle : seuil fixé sur les ${svt.photos_saines_valid} photos saines de validation seulement, puis appliqué au test → ${svt.test_defauts_detectes}/${svt.test_defauts} défauts détectés, ${svt.test_fausses_alertes}/${svt.test_sains} fausses alertes.</span>`],
+    ["🧭 Pourquoi six points de vue ?", `<p>Le jouet est photographié sous plusieurs angles : un seul modèle mélange des vues très différentes et devient flou. On regroupe les photos saines par angle (KMeans) et on entraîne un expert par groupe.</p>
+      <table><tr><th>k</th><th>AUROC (75 photos)</th><th>valid seule</th><th>test seul</th></tr>${krows}</table>
+      <p>De k = 3 à 8, l'AUROC reste entre <b>${fr(sel.plateau_k3_k8[0])}</b> et <b>${fr(sel.plateau_k3_k8[1])}</b> : un plateau. k = 6 est au milieu, et chaque expert garde au moins ${Math.min(...D.viewpoints.map(v => v.n))} photos saines. Le score de silhouette proposait k = 2, trop grossier.</p>
+      <span class="verdictline">${sel.k_choisi_sur_valid === D.summary.configuration.k ? `Choix refait sur la validation seule : on retrouve <b>k = ${sel.k_choisi_sur_valid}</b> → AUROC test ${fr(sel.auroc_test_k6)}, contre ${fr(sel.auroc_test_k1)} avec un seul modèle.` : `Choix refait sur la validation seule : k = ${sel.k_choisi_sur_valid} → AUROC test ${fr(sel.auroc_test_k_choisi_sur_valid)} (k = 6 : ${fr(sel.auroc_test_k6)} · un seul modèle : ${fr(sel.auroc_test_k1)}).`}</span>`],
+    ["⚖️ Pourquoi 0,74 et pas 0,77 ?", `<p>La variante « alignement ORB avant extraction » obtient <b>${fr(cmp.auroc_aligne)}</b> contre <b>${fr(cmp.auroc_retenu)}</b> pour le modèle retenu.</p>
+      <p>Bootstrap apparié (mêmes photos rééchantillonnées 5 000 fois) : différence <b>${cmp.difference >= 0 ? "+" : ""}${fr(cmp.difference)}</b>, IC 95 % [${fr(cmp.ic95[0])} ; ${fr(cmp.ic95[1])}]. ${signif ? "L'écart est significatif." : "<b>L'intervalle contient 0 : la différence n'est pas significative</b> avec 75 photos."} La variante gagne dans ${pct(cmp.part_ou_b_gagne)} des tirages.</p>
+      <p>Sur la validation seule, la meilleure variante serait : <b>${sel.variante_choisie_sur_valid === "aligne_k6" ? "l'alignement avant extraction" : "le modèle retenu"}</b> (valid : ${fr(ps.aligne_k6.valid)} contre ${fr(ps.retenu_k6.valid)}) ; sur le test, les deux obtiennent ${fr(ps.aligne_k6.test)} et ${fr(ps.retenu_k6.test)}.</p>
+      <span class="verdictline">On garde le modèle le plus simple et le plus rapide. L'alignement ORB + RANSAC reste utilisé pour le comparateur et pour la carte des zones.</span>`],
+    ["🧪 Validation et test bien séparés ?", `<p><b>Entraînement</b> : ${ds.entrainement_sain} photos saines du split « train ». <b>Évaluation</b> : « valid » (${sp.valid} photos, dont ${sp.valid_sains} saines) + « test » (${sp.test} photos, dont ${sp.test_sains} saines), jamais utilisées pour apprendre.</p>
+      <p><b>Doublons ?</b> Pour chaque photo d'évaluation, on a cherché la photo d'entraînement la plus ressemblante, puis mesuré l'écart de pixels après alignement : au minimum <b>${fr(sep.eval_vs_train_ecart_min, 1)}</b>, contre ${fr(sep.ecart_doublons_reference_mediane, 1)} en médiane pour deux versions d'une même photo → <b>${sep.eval_suspects} doublon suspect</b>${sep.eval_suspects > 1 ? "s" : ""}. Entre test et valid : ${sep.test_suspects}.</p>
+      <p><b>Résultats séparés</b> (même modèle) : valid AUROC ${fr(ps.retenu_k6.valid)} (IC ${fr(ps.retenu_k6.ic95_valid[0])}–${fr(ps.retenu_k6.ic95_valid[1])}) · test AUROC ${fr(ps.retenu_k6.test)} (IC ${fr(ps.retenu_k6.ic95_test[0])}–${fr(ps.retenu_k6.ic95_test[1])} : seulement ${sp.test_sains} photos saines en test, d'où l'intervalle très large).</p>
+      <span class="verdictline">Limite assumée : les choix (descripteur, k) ont d'abord été comparés sur valid + test ensemble. Refaits sur la validation seule, ils donnent les résultats test ci-dessus.</span>`],
+  ];
+  $("#justif").innerHTML = cards.map(([t, b]) => `<div class="card"><h3>${t}</h3>${b}</div>`).join("");
+} else {
+  $("#recoCard").hidden = true; $("#justifBlock").hidden = true;
+}
+
+// ------------------------------------------------------------------ démarrage
+buildChips();
+setFilter("Roue manquante", true);
+const HASH = {"#accueil": "home", "#inspection": "live", "#defi": "defi", "#seuil": "thr", "#methode": "method", "#resultats": "results", "#limites": "limits"};
+const hk = Object.keys(HASH).find(k => location.hash.startsWith(k)); if (hk) setTab(HASH[hk]);
+const m4 = location.hash.match(/^#phase([1-4])/); if (m4) { setTab("live"); setPhase(+m4[1]); }
+</script>
+</body>
+</html>

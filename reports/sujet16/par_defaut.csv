@@ -1,0 +1,6 @@
+defect,photos,alertes,taux,type
+correcto,15,4,0.26666666666666666,Sain
+falta parabrisas,13,10,0.7692307692307693,Pare-brise manquant
+falta paragolpes delantero,21,6,0.2857142857142857,Pare-chocs avant manquant
+falta paragolpes trasero,10,3,0.3,Pare-chocs arrière manquant
+falta rueda,16,9,0.5625,Roue manquante
